@@ -1,0 +1,2755 @@
+[
+  {
+    "id": "unit-1",
+    "title": "Unit 1",
+    "days": [
+      {
+        "id": "day-1",
+        "title": "V-ing và to-V",
+        "focus": "nói về việc đã làm, kế hoạch, mục tiêu và action item.",
+        "sentences": [
+          {
+            "vi": "Hôm qua tôi đã hoàn thành việc sửa lỗi đăng nhập.",
+            "en": "I finished fixing the login bug yesterday."
+          },
+          {
+            "vi": "Hôm nay tôi định kiểm tra lại luồng thanh toán.",
+            "en": "I plan to test the payment flow again today."
+          },
+          {
+            "vi": "Tôi cần xem lại log trước khi cập nhật ticket.",
+            "en": "I need to review the logs before updating the ticket."
+          },
+          {
+            "vi": "Tôi thường tránh đẩy code vào cuối ngày.",
+            "en": "I usually avoid pushing code at the end of the day."
+          },
+          {
+            "vi": "Chúng ta nên thử chạy service trên môi trường staging.",
+            "en": "We should try running the service in staging."
+          },
+          {
+            "vi": "Tôi mong được làm việc với bạn trong task này.",
+            "en": "I look forward to working with you on this task."
+          },
+          {
+            "vi": "Product owner đã đồng ý cập nhật requirement.",
+            "en": "The product owner agreed to update the requirement."
+          },
+          {
+            "vi": "Chúng tôi quyết định rollback bản release.",
+            "en": "We decided to roll back the release."
+          },
+          {
+            "vi": "Nhớ thêm test case cho trường hợp này nhé.",
+            "en": "Please remember to add a test case for this scenario."
+          },
+          {
+            "vi": "Tôi quên đính kèm ảnh lỗi vào ticket.",
+            "en": "I forgot to attach the error screenshot to the ticket."
+          },
+          {
+            "vi": "Team đã ngừng sử dụng thư viện cũ.",
+            "en": "The team stopped using the old library."
+          },
+          {
+            "vi": "Tôi tạm dừng để kiểm tra kết quả build.",
+            "en": "I stopped to check the build result."
+          },
+          {
+            "vi": "Lỗi này đang ngăn chúng tôi deploy lên production.",
+            "en": "This issue is preventing us from deploying to production."
+          },
+          {
+            "vi": "Cải thiện thời gian phản hồi là ưu tiên của chúng tôi.",
+            "en": "Improving the response time is our priority."
+          },
+          {
+            "vi": "Mục tiêu của tôi là giảm số lỗi sau release.",
+            "en": "My goal is to reduce the number of post-release bugs."
+          },
+          {
+            "vi": "Cảm ơn bạn đã giúp tôi kiểm tra pull request.",
+            "en": "Thanks for helping me review the pull request."
+          },
+          {
+            "vi": "Hãy chạy toàn bộ test trước khi merge.",
+            "en": "Please run all the tests before merging."
+          },
+          {
+            "vi": "Sau khi kiểm tra API, tôi sẽ cập nhật tài liệu.",
+            "en": "After testing the API, I'll update the documentation."
+          },
+          {
+            "vi": "Chúng ta cần tiếp tục theo dõi CPU sau khi deploy.",
+            "en": "We need to keep monitoring the CPU after deployment."
+          },
+          {
+            "vi": "Tôi đề xuất chuyển phần này sang sprint sau.",
+            "en": "I suggest moving this part to the next sprint."
+          },
+          {
+            "vi": "Tôi cần một người xem lại thay đổi database này.",
+            "en": "I need someone to review this database change."
+          },
+          {
+            "vi": "A: Hôm nay bạn định làm gì? B: Tôi định hoàn thành API và bắt đầu viết test.",
+            "en": "A: What are you planning to do today? B: I'm planning to finish the API and start writing tests."
+          },
+          {
+            "vi": "A: Bạn đã xử lý xong bug chưa? B: Chưa, tôi vẫn đang cố tìm nguyên nhân.",
+            "en": "A: Have you finished fixing the bug? B: Not yet. I'm still trying to find the root cause."
+          },
+          {
+            "vi": "A: Bạn có thể review PR này không? B: Được, tôi sẽ xem sau cuộc họp.",
+            "en": "A: Could you review this PR? B: Sure. I'll take a look after the meeting."
+          },
+          {
+            "vi": "A: Vì sao build bị fail? B: Tôi quên cập nhật biến môi trường.",
+            "en": "A: Why did the build fail? B: I forgot to update the environment variable."
+          },
+          {
+            "vi": "A: Chúng ta có nên release hôm nay không? B: Tôi đề xuất đợi test xong.",
+            "en": "A: Should we release today? B: I suggest waiting until the tests are done."
+          },
+          {
+            "vi": "A: Bạn có gặp blocker nào không? B: Có, tôi cần quyền truy cập để tiếp tục.",
+            "en": "A: Do you have any blockers? B: Yes. I need access to continue working."
+          },
+          {
+            "vi": "A: Cảm ơn bạn đã hỗ trợ incident tối qua. B: Không có gì, tôi rất vui vì đã giúp được.",
+            "en": "A: Thanks for helping with the incident last night. B: No problem. I'm glad I could help."
+          },
+          {
+            "vi": "A: Bạn có muốn pair programming không? B: Có, làm cùng nhau sẽ giúp xử lý nhanh hơn.",
+            "en": "A: Do you want to do some pair programming? B: Yes. Working together should help us solve it faster."
+          },
+          {
+            "vi": "A: Bước tiếp theo là gì? B: Chúng ta cần xác nhận requirement trước khi bắt đầu code.",
+            "en": "A: What's the next step? B: We need to confirm the requirement before starting to code."
+          }
+        ]
+      },
+      {
+        "id": "day-2",
+        "title": "Phân từ",
+        "focus": "mô tả bug, code, service, kết quả kiểm thử và trạng thái công việc.",
+        "sentences": [
+          {
+            "vi": "Bài test đang bị fail này chặn quá trình merge.",
+            "en": "The failing test is blocking the merge."
+          },
+          {
+            "vi": "Vấn đề được báo cáo sáng nay đã được xử lý.",
+            "en": "The issue reported this morning has been fixed."
+          },
+          {
+            "vi": "Service đang chạy trên staging dùng database mới.",
+            "en": "The service running in staging uses the new database."
+          },
+          {
+            "vi": "Log được thu thập từ production không có dữ liệu nhạy cảm.",
+            "en": "The logs collected from production contain no sensitive data."
+          },
+          {
+            "vi": "Requirement này khá khó hiểu.",
+            "en": "This requirement is confusing."
+          },
+          {
+            "vi": "Cả team đang bối rối vì acceptance criteria.",
+            "en": "The whole team is confused by the acceptance criteria."
+          },
+          {
+            "vi": "Bản build bị lỗi đã được thay thế.",
+            "en": "The broken build has been replaced."
+          },
+          {
+            "vi": "Tài liệu được cập nhật đã có ví dụ mới.",
+            "en": "The updated documentation includes a new example."
+          },
+          {
+            "vi": "Những người dùng bị ảnh hưởng đã nhận được thông báo.",
+            "en": "The affected users have been notified."
+          },
+          {
+            "vi": "Thay đổi được yêu cầu không nằm trong scope hiện tại.",
+            "en": "The requested change is outside the current scope."
+          },
+          {
+            "vi": "Pull request đang chờ cần thêm một approval.",
+            "en": "The pending pull request needs one more approval."
+          },
+          {
+            "vi": "Đoạn code bị lặp này nên được đưa vào một hàm chung.",
+            "en": "This duplicated code should be moved into a shared function."
+          },
+          {
+            "vi": "Trường dữ liệu bị thiếu đang gây ra lỗi validation.",
+            "en": "The missing field is causing the validation error."
+          },
+          {
+            "vi": "Response mong đợi phải chứa mã đơn hàng.",
+            "en": "The expected response should include the order ID."
+          },
+          {
+            "vi": "Phiên bản được deploy hôm qua vẫn ổn định.",
+            "en": "The version deployed yesterday is still stable."
+          },
+          {
+            "vi": "Môi trường được cấu hình sai đang dùng URL cũ.",
+            "en": "The misconfigured environment is using the old URL."
+          },
+          {
+            "vi": "Endpoint mới được thêm vào cần được kiểm tra tải.",
+            "en": "The newly added endpoint needs load testing."
+          },
+          {
+            "vi": "Test case bao phủ trường hợp biên này đang bị fail.",
+            "en": "The test covering this edge case is failing."
+          },
+          {
+            "vi": "Cảnh báo hiển thị trên dashboard không nghiêm trọng.",
+            "en": "The warning shown on the dashboard is not critical."
+          },
+          {
+            "vi": "Task được giao cho tôi phụ thuộc vào team backend.",
+            "en": "The task assigned to me depends on the backend team."
+          },
+          {
+            "vi": "Lỗi xảy ra khi refresh token đã được tái hiện.",
+            "en": "The error occurring during token refresh has been reproduced."
+          },
+          {
+            "vi": "A: Bạn đã tìm thấy lỗi chưa? B: Rồi, một giá trị bị thiếu đang làm request bị fail.",
+            "en": "A: Did you find the bug? B: Yes. A missing value is causing the request to fail."
+          },
+          {
+            "vi": "A: Bản release mới thế nào? B: Các chức năng được kiểm tra đều hoạt động tốt.",
+            "en": "A: How's the new release? B: All the tested features are working well."
+          },
+          {
+            "vi": "A: Sao bạn trông lo vậy? B: Tôi đang lo vì số lỗi tăng lên.",
+            "en": "A: Why do you look worried? B: I'm worried about the increasing number of errors."
+          },
+          {
+            "vi": "A: Đây có phải ticket đã được cập nhật không? B: Đúng, acceptance criteria đã được làm rõ.",
+            "en": "A: Is this the updated ticket? B: Yes. The acceptance criteria have been clarified."
+          },
+          {
+            "vi": "A: Service nào đang gây ra timeout? B: Service xử lý thanh toán đang phản hồi chậm.",
+            "en": "A: Which service is causing the timeout? B: The service handling payments is responding slowly."
+          },
+          {
+            "vi": "A: Bạn thấy buổi demo thế nào? B: Tôi rất hài lòng với phản hồi nhận được.",
+            "en": "A: What did you think of the demo? B: I was really pleased with the feedback we received."
+          },
+          {
+            "vi": "A: Chúng ta có thể merge chưa? B: Chưa, vẫn còn một comment chưa được xử lý.",
+            "en": "A: Can we merge now? B: Not yet. There's still one unresolved comment."
+          },
+          {
+            "vi": "A: Vì sao job này bị dừng? B: Agent chạy job đã bị mất kết nối.",
+            "en": "A: Why was this job stopped? B: The agent running the job lost its connection."
+          },
+          {
+            "vi": "A: Bạn đang kiểm tra gì vậy? B: Tôi đang xem các request được gửi từ ứng dụng mobile.",
+            "en": "A: What are you checking? B: I'm looking at the requests sent from the mobile app."
+          }
+        ]
+      },
+      {
+        "id": "day-3",
+        "title": "Mệnh đề danh ngữ và mệnh đề trạng ngữ",
+        "focus": "giải thích blocker, nguyên nhân, điều kiện và quyết định.",
+        "sentences": [
+          {
+            "vi": "Tôi nghĩ rằng thay đổi này sẽ ảnh hưởng đến API.",
+            "en": "I think that this change will affect the API."
+          },
+          {
+            "vi": "Chúng ta cần biết liệu khách hàng có đồng ý hay không.",
+            "en": "We need to know whether the customer agrees."
+          },
+          {
+            "vi": "Điều làm tôi lo là chúng ta chưa có rollback plan.",
+            "en": "What concerns me is that we don't have a rollback plan yet."
+          },
+          {
+            "vi": "Vấn đề là môi trường test không ổn định.",
+            "en": "The problem is that the test environment is unstable."
+          },
+          {
+            "vi": "Tôi không biết vì sao request này bị từ chối.",
+            "en": "I don't know why this request was rejected."
+          },
+          {
+            "vi": "Bạn xác nhận giúp khi nào requirement sẽ sẵn sàng nhé.",
+            "en": "Could you confirm when the requirement will be ready?"
+          },
+          {
+            "vi": "Tôi đang kiểm tra xem lỗi này xảy ra như thế nào.",
+            "en": "I'm checking how this error occurs."
+          },
+          {
+            "vi": "Chúng tôi đã thống nhất rằng việc release cần thêm một ngày.",
+            "en": "We agreed that the release needs one more day."
+          },
+          {
+            "vi": "Nếu test pass, tôi sẽ merge pull request.",
+            "en": "If the tests pass, I'll merge the pull request."
+          },
+          {
+            "vi": "Tôi bị block vì chưa có quyền truy cập database.",
+            "en": "I'm blocked because I don't have database access yet."
+          },
+          {
+            "vi": "Mặc dù lỗi không thường xuyên xảy ra, chúng ta vẫn nên sửa nó.",
+            "en": "Although the error is rare, we should still fix it."
+          },
+          {
+            "vi": "Trước khi deploy, hãy kiểm tra lại biến môi trường.",
+            "en": "Before we deploy, let's check the environment variables again."
+          },
+          {
+            "vi": "Sau khi job hoàn tất, tôi sẽ gửi kết quả cho bạn.",
+            "en": "After the job finishes, I'll send you the result."
+          },
+          {
+            "vi": "Trong khi tôi sửa backend, bạn có thể kiểm tra frontend.",
+            "en": "While I fix the backend, you can check the frontend."
+          },
+          {
+            "vi": "Chúng ta không thể đóng ticket trừ khi QA xác nhận.",
+            "en": "We can't close the ticket unless QA confirms the fix."
+          },
+          {
+            "vi": "Vì requirement đã thay đổi, chúng ta cần cập nhật estimate.",
+            "en": "Since the requirement has changed, we need to update the estimate."
+          },
+          {
+            "vi": "Khi có kết quả test, tôi sẽ báo cho cả team.",
+            "en": "When I have the test results, I'll let the whole team know."
+          },
+          {
+            "vi": "Tôi đã tìm thấy nơi dữ liệu bị thay đổi.",
+            "en": "I found where the data was changed."
+          },
+          {
+            "vi": "Ai xử lý incident cũng cần cập nhật timeline.",
+            "en": "Whoever handles the incident needs to update the timeline."
+          },
+          {
+            "vi": "Đây chính là điều product manager đã yêu cầu.",
+            "en": "This is exactly what the product manager asked for."
+          },
+          {
+            "vi": "Tôi chưa chắc liệu chúng ta có nên cache dữ liệu này không.",
+            "en": "I'm not sure whether we should cache this data."
+          },
+          {
+            "vi": "A: Bạn có biết vì sao deployment bị fail không? B: Tôi nghĩ là vì secret đã hết hạn.",
+            "en": "A: Do you know why the deployment failed? B: I think it's because the secret expired."
+          },
+          {
+            "vi": "A: Khi nào bạn có thể hoàn thành? B: Nếu không có blocker mới, tôi sẽ xong trước cuối ngày.",
+            "en": "A: When can you finish it? B: If there are no new blockers, I'll be done by the end of the day."
+          },
+          {
+            "vi": "A: Điều gì đang chặn bạn? B: Tôi đang đợi team security cấp quyền.",
+            "en": "A: What's blocking you? B: I'm waiting for the security team to grant access."
+          },
+          {
+            "vi": "A: Chúng ta có nên đổi thiết kế không? B: Có, vì cách hiện tại khó bảo trì.",
+            "en": "A: Should we change the design? B: Yes, because the current approach is hard to maintain."
+          },
+          {
+            "vi": "A: Bạn đã xác nhận khách hàng muốn gì chưa? B: Rồi, họ muốn export dữ liệu theo tháng.",
+            "en": "A: Have you confirmed what the customer wants? B: Yes. They want to export the data by month."
+          },
+          {
+            "vi": "A: Nếu hotfix không hiệu quả thì sao? B: Chúng ta sẽ rollback ngay.",
+            "en": "A: What if the hotfix doesn't work? B: We'll roll it back right away."
+          },
+          {
+            "vi": "A: Bạn có thể giải thích cách lỗi này xảy ra không? B: Nó xảy ra khi hai request cập nhật cùng một record.",
+            "en": "A: Can you explain how this bug happens? B: It happens when two requests update the same record."
+          },
+          {
+            "vi": "A: Vì sao chúng ta cần thêm thời gian? B: Vì phạm vi lớn hơn so với estimate ban đầu.",
+            "en": "A: Why do we need more time? B: Because the scope is larger than the original estimate."
+          },
+          {
+            "vi": "A: Hãy báo tôi khi pipeline chạy xong. B: Được, tôi sẽ gửi link ngay khi có kết quả.",
+            "en": "A: Let me know when the pipeline finishes. B: Sure. I'll send you the link as soon as I have the result."
+          }
+        ]
+      },
+      {
+        "id": "day-4",
+        "title": "Mệnh đề quan hệ",
+        "focus": "mô tả người, ticket, pull request, service và tài liệu trong công việc.",
+        "sentences": [
+          {
+            "vi": "Developer đã sửa lỗi này đang nghỉ hôm nay.",
+            "en": "The developer who fixed this bug is off today."
+          },
+          {
+            "vi": "Ticket mà bạn tạo đã được chuyển sang sprint sau.",
+            "en": "The ticket that you created was moved to the next sprint."
+          },
+          {
+            "vi": "Branch chứa hotfix đã được bảo vệ.",
+            "en": "The branch that contains the hotfix is protected."
+          },
+          {
+            "vi": "Service xử lý email đang bị chậm.",
+            "en": "The service that handles emails is running slowly."
+          },
+          {
+            "vi": "Khách hàng đã báo lỗi muốn một bản cập nhật hôm nay.",
+            "en": "The customer who reported the issue wants an update today."
+          },
+          {
+            "vi": "Đây là cuộc họp mà chúng ta sẽ chốt scope.",
+            "en": "This is the meeting where we'll finalize the scope."
+          },
+          {
+            "vi": "Tôi nhớ ngày chúng ta release phiên bản đầu tiên.",
+            "en": "I remember the day when we released the first version."
+          },
+          {
+            "vi": "Đây là lý do vì sao pipeline bị fail.",
+            "en": "This is the reason why the pipeline failed."
+          },
+          {
+            "vi": "Pull request mà tôi đang review có hơn ba mươi file thay đổi.",
+            "en": "The pull request that I'm reviewing has more than thirty changed files."
+          },
+          {
+            "vi": "Bài test kiểm tra timeout đang không ổn định.",
+            "en": "The test that checks the timeout is unstable."
+          },
+          {
+            "vi": "Endpoint trả về thông tin người dùng cần phân trang.",
+            "en": "The endpoint that returns user information needs pagination."
+          },
+          {
+            "vi": "Staging là môi trường nơi chúng ta kiểm tra trước khi release.",
+            "en": "Staging is the environment where we test before a release."
+          },
+          {
+            "vi": "Người mà bạn cần trao đổi là tech lead của team tôi.",
+            "en": "The person whom you need to talk to is my team's tech lead."
+          },
+          {
+            "vi": "Tính năng có deadline bị thay đổi cần được estimate lại.",
+            "en": "The feature whose deadline changed needs to be estimated again."
+          },
+          {
+            "vi": "Các log mà chúng ta thu thập cho thấy lỗi bắt đầu lúc 2 giờ.",
+            "en": "The logs that we collected show that the error started at two."
+          },
+          {
+            "vi": "Dashboard mà operations đang theo dõi đã có thêm cảnh báo.",
+            "en": "The dashboard that operations is monitoring has a new alert."
+          },
+          {
+            "vi": "Lỗi ảnh hưởng đến người dùng mobile đã được ưu tiên.",
+            "en": "The bug that affects mobile users has been prioritized."
+          },
+          {
+            "vi": "Đồng nghiệp giúp tôi debug đang tham gia một cuộc họp.",
+            "en": "The colleague who helped me debug is in a meeting."
+          },
+          {
+            "vi": "Tài liệu mà bạn gửi rất dễ hiểu.",
+            "en": "The document that you sent is easy to follow."
+          },
+          {
+            "vi": "Team sở hữu service này đang điều tra incident.",
+            "en": "The team that owns this service is investigating the incident."
+          },
+          {
+            "vi": "Bản build được deploy lên staging đã pass smoke test.",
+            "en": "The build that was deployed to staging passed the smoke test."
+          },
+          {
+            "vi": "A: Ai có thể approve PR này? B: Sarah, người phụ trách module này, có thể approve.",
+            "en": "A: Who can approve this PR? B: Sarah, who owns this module, can approve it."
+          },
+          {
+            "vi": "A: Bạn đang sửa ticket nào? B: Ticket mà QA tạo sáng nay.",
+            "en": "A: Which ticket are you working on? B: The one that QA created this morning."
+          },
+          {
+            "vi": "A: Đây có phải server bị restart không? B: Đúng, đây là server đã hết bộ nhớ.",
+            "en": "A: Is this the server that was restarted? B: Yes. It's the server that ran out of memory."
+          },
+          {
+            "vi": "A: Cuộc họp nào cần tôi tham gia? B: Cuộc họp mà chúng ta sẽ thảo luận về kiến trúc.",
+            "en": "A: Which meeting do I need to join? B: The meeting where we'll discuss the architecture."
+          },
+          {
+            "vi": "A: Bạn có link tài liệu không? B: Có, đây là tài liệu mô tả API mới.",
+            "en": "A: Do you have the document link? B: Yes. This is the document that describes the new API."
+          },
+          {
+            "vi": "A: Vì sao task này bị mở lại? B: Vì lỗi mà chúng ta đã sửa lại xuất hiện.",
+            "en": "A: Why was this task reopened? B: Because the bug that we fixed came back."
+          },
+          {
+            "vi": "A: Ai đang xử lý incident? B: Team quản lý payment service đang xử lý.",
+            "en": "A: Who's handling the incident? B: The team that manages the payment service is handling it."
+          },
+          {
+            "vi": "A: Khi nào là ngày release? B: Thứ Sáu, ngày mà đợt regression test kết thúc.",
+            "en": "A: When is the release date? B: Friday, which is when the regression test ends."
+          },
+          {
+            "vi": "A: Đây có phải lý do chúng ta cần rollback không? B: Đúng, lỗi này ảnh hưởng đến mọi request mới.",
+            "en": "A: Is this the reason why we need to roll back? B: Yes. This bug affects every new request."
+          }
+        ]
+      },
+      {
+        "id": "day-5",
+        "title": "It và There",
+        "focus": "trình bày tình trạng, nhận định, cuộc họp và deployment.",
+        "sentences": [
+          {
+            "vi": "Việc kiểm tra dữ liệu trước khi migrate rất quan trọng.",
+            "en": "It is important to check the data before the migration."
+          },
+          {
+            "vi": "Có vẻ như service đã hoạt động bình thường trở lại.",
+            "en": "It looks like the service is working normally again."
+          },
+          {
+            "vi": "Có vẻ chúng ta cần thêm thời gian để kiểm thử.",
+            "en": "It seems that we need more time for testing."
+          },
+          {
+            "vi": "Mất khoảng mười phút để pipeline hoàn tất.",
+            "en": "It takes about ten minutes for the pipeline to finish."
+          },
+          {
+            "vi": "Việc bạn chia sẻ màn hình rất hữu ích.",
+            "en": "It was helpful when you shared your screen."
+          },
+          {
+            "vi": "Rất khó tái hiện lỗi này trên máy local.",
+            "en": "It is hard to reproduce this issue locally."
+          },
+          {
+            "vi": "Sẽ tốt hơn nếu chúng ta chia task này thành hai phần.",
+            "en": "It would be better to split this task into two parts."
+          },
+          {
+            "vi": "Bây giờ có thể retry job một cách an toàn.",
+            "en": "It is safe to retry the job now."
+          },
+          {
+            "vi": "Chưa rõ ai sẽ phụ trách phần backend.",
+            "en": "It is not clear who will own the backend work."
+          },
+          {
+            "vi": "Hóa ra cache cũ là nguyên nhân của vấn đề.",
+            "en": "It turned out that the old cache was causing the problem."
+          },
+          {
+            "vi": "Có một blocker liên quan đến quyền truy cập.",
+            "en": "There is a blocker related to access permissions."
+          },
+          {
+            "vi": "Có hai cách để xử lý vấn đề này.",
+            "en": "There are two ways to handle this issue."
+          },
+          {
+            "vi": "Không có downtime trong lần deploy vừa rồi.",
+            "en": "There was no downtime during the last deployment."
+          },
+          {
+            "vi": "Tối nay sẽ có một đợt bảo trì ngắn.",
+            "en": "There will be a short maintenance window tonight."
+          },
+          {
+            "vi": "Có vẻ có vấn đề với database connection.",
+            "en": "There seems to be a problem with the database connection."
+          },
+          {
+            "vi": "Hình như có một request bị kẹt trong queue.",
+            "en": "There appears to be a request stuck in the queue."
+          },
+          {
+            "vi": "Không cần tạo thêm ticket cho cùng một lỗi.",
+            "en": "There is no need to create another ticket for the same bug."
+          },
+          {
+            "vi": "Có thể sẽ có một chút chậm trễ trong quá trình deploy.",
+            "en": "There may be a slight delay during the deployment."
+          },
+          {
+            "vi": "Vẫn còn ba comment cần được xử lý.",
+            "en": "There are still three comments to address."
+          },
+          {
+            "vi": "Không có đủ thông tin để estimate chính xác.",
+            "en": "There isn't enough information to estimate this accurately."
+          },
+          {
+            "vi": "Đã có một thay đổi trong kế hoạch release.",
+            "en": "There has been a change in the release plan."
+          },
+          {
+            "vi": "A: Có vấn đề gì trên production không? B: Có một lỗi nhỏ trong trang báo cáo.",
+            "en": "A: Is there any issue in production? B: There's a minor bug on the report page."
+          },
+          {
+            "vi": "A: Mất bao lâu để rollback? B: Mất khoảng năm phút.",
+            "en": "A: How long does it take to roll back? B: It takes about five minutes."
+          },
+          {
+            "vi": "A: Có ai đang theo dõi deployment không? B: Có, hai người trong team operations đang theo dõi.",
+            "en": "A: Is anyone monitoring the deployment? B: Yes. There are two people from operations watching it."
+          },
+          {
+            "vi": "A: Có cần họp ngay không? B: Tôi nghĩ chưa cần. Chúng ta có thể cập nhật qua chat.",
+            "en": "A: Is it necessary to meet now? B: I don't think so. We can share updates in the chat."
+          },
+          {
+            "vi": "A: Có vẻ dashboard không cập nhật. B: Đúng, có thể có độ trễ dữ liệu.",
+            "en": "A: It looks like the dashboard isn't updating. B: Right. There may be a delay in the data."
+          },
+          {
+            "vi": "A: Có thay đổi gì trong scope không? B: Có, có thêm một trường mới trong form.",
+            "en": "A: Is there any change in scope? B: Yes. There's one new field in the form."
+          },
+          {
+            "vi": "A: Có dễ sửa lỗi này không? B: Khó nói trước khi chúng ta xem log.",
+            "en": "A: Is it easy to fix this bug? B: It's hard to say before we check the logs."
+          },
+          {
+            "vi": "A: Có đủ test case chưa? B: Chưa, vẫn còn vài trường hợp biên.",
+            "en": "A: Are there enough test cases? B: Not yet. There are still a few edge cases."
+          },
+          {
+            "vi": "A: Buổi demo thế nào? B: Diễn ra tốt, nhưng có một câu hỏi chúng ta cần trả lời sau.",
+            "en": "A: How did the demo go? B: It went well, but there's one question we need to answer later."
+          }
+        ]
+      },
+      {
+        "id": "day-6",
+        "title": "Cấu trúc so sánh và cấu trúc song song",
+        "focus": "so sánh giải pháp, sắp xếp ưu tiên và báo cáo tiến độ.",
+        "sentences": [
+          {
+            "vi": "Cách mới nhanh hơn cách cũ.",
+            "en": "The new approach is faster than the old one."
+          },
+          {
+            "vi": "Bản release này ổn định như phiên bản trước.",
+            "en": "This release is as stable as the previous version."
+          },
+          {
+            "vi": "Rollback ít rủi ro hơn việc sửa trực tiếp trên production.",
+            "en": "Rolling back is less risky than fixing it directly in production."
+          },
+          {
+            "vi": "Incident này là việc khẩn cấp nhất hôm nay.",
+            "en": "This incident is the most urgent task today."
+          },
+          {
+            "vi": "Giải pháp đơn giản hơn thường dễ bảo trì hơn.",
+            "en": "A simpler solution is usually easier to maintain."
+          },
+          {
+            "vi": "Queue mới đáng tin cậy hơn queue cũ.",
+            "en": "The new queue is more reliable than the old one."
+          },
+          {
+            "vi": "Requirement này không rõ bằng requirement trước.",
+            "en": "This requirement is not as clear as the previous one."
+          },
+          {
+            "vi": "Regression test mất thời gian gấp đôi smoke test.",
+            "en": "The regression test takes twice as long as the smoke test."
+          },
+          {
+            "vi": "Log càng rõ thì việc debug càng dễ.",
+            "en": "The clearer the logs are, the easier debugging becomes."
+          },
+          {
+            "vi": "Chúng ta cần cập nhật cả frontend và backend.",
+            "en": "We need to update both the frontend and the backend."
+          },
+          {
+            "vi": "Chúng ta có thể sửa ngay hoặc rollback.",
+            "en": "We can either fix it now or roll it back."
+          },
+          {
+            "vi": "Cả cache lẫn database đều không phải nguyên nhân.",
+            "en": "Neither the cache nor the database is the cause."
+          },
+          {
+            "vi": "Thay đổi này không chỉ cải thiện tốc độ mà còn giảm chi phí.",
+            "en": "This change not only improves performance but also reduces cost."
+          },
+          {
+            "vi": "Tôi thích cập nhật nhanh qua chat hơn là họp thêm.",
+            "en": "I'd rather send a quick update in the chat than have another meeting."
+          },
+          {
+            "vi": "Task này có mức ưu tiên giống bug đăng nhập.",
+            "en": "This task has the same priority as the login bug."
+          },
+          {
+            "vi": "Sprint này có ít bug hơn sprint trước.",
+            "en": "This sprint has fewer bugs than the last one."
+          },
+          {
+            "vi": "Chúng ta cần nhiều thời gian hơn để kiểm tra migration.",
+            "en": "We need more time to test the migration."
+          },
+          {
+            "vi": "Hãy review phần security kỹ như phần business logic.",
+            "en": "Please review the security part as carefully as the business logic."
+          },
+          {
+            "vi": "Lỗi backend có ảnh hưởng lớn hơn lỗi giao diện.",
+            "en": "The backend bug has a bigger impact than the UI issue."
+          },
+          {
+            "vi": "Đây là estimate gần nhất với khối lượng thực tế.",
+            "en": "This estimate is the closest to the actual workload."
+          },
+          {
+            "vi": "Chúng ta cần vừa theo dõi hệ thống vừa cập nhật cho khách hàng.",
+            "en": "We need to both monitor the system and keep the customer updated."
+          },
+          {
+            "vi": "A: Cách nào nhanh hơn? B: Dùng script nhanh hơn cập nhật thủ công.",
+            "en": "A: Which approach is faster? B: Using a script is faster than updating everything manually."
+          },
+          {
+            "vi": "A: Bug nào nghiêm trọng hơn? B: Bug thanh toán nghiêm trọng hơn bug hiển thị.",
+            "en": "A: Which bug is more serious? B: The payment bug is more serious than the display issue."
+          },
+          {
+            "vi": "A: Chúng ta nên cache hay tối ưu query? B: Tôi nghĩ tối ưu query vừa an toàn hơn vừa dễ kiểm tra hơn.",
+            "en": "A: Should we add caching or optimize the query? B: I think optimizing the query is both safer and easier to test."
+          },
+          {
+            "vi": "A: Tiến độ hôm nay thế nào? B: Tốt hơn hôm qua, nhưng vẫn chậm hơn kế hoạch.",
+            "en": "A: How's the progress today? B: Better than yesterday, but still slower than planned."
+          },
+          {
+            "vi": "A: Bạn thích họp hay cập nhật qua chat? B: Tôi thích cập nhật qua chat hơn nếu không cần quyết định ngay.",
+            "en": "A: Do you prefer a meeting or a chat update? B: I prefer a chat update when no immediate decision is needed."
+          },
+          {
+            "vi": "A: Service mới có ổn định không? B: Nó ổn định như service cũ nhưng phản hồi nhanh hơn.",
+            "en": "A: Is the new service stable? B: It's as stable as the old one, but it responds faster."
+          },
+          {
+            "vi": "A: Việc gì quan trọng nhất lúc này? B: Khôi phục service và thông báo cho người dùng.",
+            "en": "A: What's most important right now? B: Restoring the service and notifying the users."
+          },
+          {
+            "vi": "A: Team nào có ít task hơn? B: Team backend có ít task hơn nhưng có nhiều incident hơn.",
+            "en": "A: Which team has fewer tasks? B: The backend team has fewer tasks but more incidents."
+          },
+          {
+            "vi": "A: Chúng ta có cần thêm người không? B: Có. Càng có nhiều request, chúng ta càng cần hỗ trợ.",
+            "en": "A: Do we need more people? B: Yes. The more requests we get, the more support we need."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unit-2",
+    "title": "Unit 2",
+    "days": [
+      {
+        "id": "day-1",
+        "title": "Năm cấu trúc câu cơ bản",
+        "focus": "diễn đạt ngắn gọn trong stand-up, chat nhóm và trao đổi công việc.",
+        "sentences": [
+          {
+            "vi": "API đã sẵn sàng.",
+            "en": "The API is ready."
+          },
+          {
+            "vi": "Service đã ngừng chạy.",
+            "en": "The service has stopped."
+          },
+          {
+            "vi": "Tôi đã sửa lỗi đăng nhập.",
+            "en": "I fixed the login bug."
+          },
+          {
+            "vi": "Tôi đã gửi cho team một bản cập nhật.",
+            "en": "I sent the team an update."
+          },
+          {
+            "vi": "Thay đổi này giúp quá trình deploy an toàn hơn.",
+            "en": "This change makes the deployment safer."
+          },
+          {
+            "vi": "Bản build đã fail sáng nay.",
+            "en": "The build failed this morning."
+          },
+          {
+            "vi": "Giao diện mới trông gọn gàng hơn.",
+            "en": "The new UI looks cleaner."
+          },
+          {
+            "vi": "Cả team đã review pull request.",
+            "en": "The whole team reviewed the pull request."
+          },
+          {
+            "vi": "Tech lead đã cho tôi một vài góp ý.",
+            "en": "The tech lead gave me some feedback."
+          },
+          {
+            "vi": "Cách xử lý này giữ cho dữ liệu nhất quán.",
+            "en": "This approach keeps the data consistent."
+          },
+          {
+            "vi": "Cuộc họp bắt đầu lúc chín giờ.",
+            "en": "The meeting starts at nine."
+          },
+          {
+            "vi": "Endpoint này trả về lỗi 500.",
+            "en": "This endpoint returns a 500 error."
+          },
+          {
+            "vi": "Tôi thấy giải pháp này khá thực tế.",
+            "en": "I consider this solution practical."
+          },
+          {
+            "vi": "A: Bản build thế nào rồi? B: Nó đã sẵn sàng để test.",
+            "en": "A: How's the build? B: It's ready for testing."
+          },
+          {
+            "vi": "A: Hôm qua bạn làm gì? B: Tôi đã sửa hai bug.",
+            "en": "A: What did you work on yesterday? B: I fixed two bugs."
+          },
+          {
+            "vi": "A: Ai đã gửi bạn log? B: Team operations đã gửi cho tôi.",
+            "en": "A: Who sent you the logs? B: The operations team sent them to me."
+          },
+          {
+            "vi": "A: Thay đổi này có tác dụng gì? B: Nó giúp response nhỏ hơn.",
+            "en": "A: What does this change do? B: It makes the response smaller."
+          },
+          {
+            "vi": "A: Bạn thấy requirement thế nào? B: Tôi thấy nó chưa rõ.",
+            "en": "A: What do you think of the requirement? B: I find it unclear."
+          },
+          {
+            "vi": "A: Có ai đang dùng môi trường test không? B: QA đang chạy regression test.",
+            "en": "A: Is anyone using the test environment? B: QA is running the regression test."
+          }
+        ]
+      },
+      {
+        "id": "day-2",
+        "title": "Các dạng thức của động từ",
+        "focus": "thì, hòa hợp chủ ngữ - động từ và động từ tình thái trong stand-up.",
+        "sentences": [
+          {
+            "vi": "Hôm qua tôi đã sửa lỗi tính sai tổng tiền.",
+            "en": "I fixed the incorrect total calculation yesterday."
+          },
+          {
+            "vi": "Hôm nay tôi đang làm phần export dữ liệu.",
+            "en": "I'm working on the data export today."
+          },
+          {
+            "vi": "Tôi đã hoàn thành phần backend của task này.",
+            "en": "I've completed the backend part of this task."
+          },
+          {
+            "vi": "Pipeline đã bị fail từ sáng nay.",
+            "en": "The pipeline has been failing since this morning."
+          },
+          {
+            "vi": "Chúng tôi sẽ deploy hotfix sau giờ ăn trưa.",
+            "en": "We'll deploy the hotfix after lunch."
+          },
+          {
+            "vi": "Team đang lên kế hoạch nâng cấp framework.",
+            "en": "The team is planning to upgrade the framework."
+          },
+          {
+            "vi": "Job đồng bộ chạy mỗi mười phút.",
+            "en": "The sync job runs every ten minutes."
+          },
+          {
+            "vi": "Các thành viên trong team cập nhật tiến độ mỗi sáng.",
+            "en": "The team members share their progress every morning."
+          },
+          {
+            "vi": "Mỗi request mất khoảng hai giây.",
+            "en": "Each request takes about two seconds."
+          },
+          {
+            "vi": "Những thay đổi này ảnh hưởng đến cả mobile app.",
+            "en": "These changes affect the mobile app as well."
+          },
+          {
+            "vi": "Dữ liệu test đã sẵn sàng.",
+            "en": "The test data is ready."
+          },
+          {
+            "vi": "Cả frontend và backend đều cần được cập nhật.",
+            "en": "Both the frontend and the backend need to be updated."
+          },
+          {
+            "vi": "Hoặc product manager hoặc tech lead sẽ approve thay đổi này.",
+            "en": "Either the product manager or the tech lead will approve this change."
+          },
+          {
+            "vi": "Tôi có thể xử lý phần này hôm nay.",
+            "en": "I can handle this part today."
+          },
+          {
+            "vi": "Chúng ta nên thêm retry cho request này.",
+            "en": "We should add a retry for this request."
+          },
+          {
+            "vi": "Bản release có thể bị trễ một ngày.",
+            "en": "The release may be delayed by one day."
+          },
+          {
+            "vi": "Chúng ta phải kiểm tra backup trước khi migrate.",
+            "en": "We must check the backup before the migration."
+          },
+          {
+            "vi": "Bạn không cần tham gia nếu đã xem recording.",
+            "en": "You don't have to join if you've watched the recording."
+          },
+          {
+            "vi": "Bạn có thể gửi lại request mẫu cho tôi không?",
+            "en": "Could you send me the sample request again?"
+          },
+          {
+            "vi": "Tôi sẽ rollback nếu lỗi tiếp tục xảy ra.",
+            "en": "I would roll back if the error kept happening."
+          },
+          {
+            "vi": "Chúng ta có thể cần thêm một người review.",
+            "en": "We might need one more reviewer."
+          },
+          {
+            "vi": "Tôi cần xác nhận scope với product owner.",
+            "en": "I need to confirm the scope with the product owner."
+          },
+          {
+            "vi": "Tôi phải cập nhật tài liệu trước buổi demo.",
+            "en": "I have to update the documentation before the demo."
+          },
+          {
+            "vi": "Trước đây chúng tôi deploy thủ công.",
+            "en": "We used to deploy manually."
+          },
+          {
+            "vi": "Chúng tôi sẽ chạy load test vào chiều nay.",
+            "en": "We're going to run a load test this afternoon."
+          },
+          {
+            "vi": "Tôi vẫn chưa nhận được quyền truy cập.",
+            "en": "I haven't received access yet."
+          },
+          {
+            "vi": "Khi tôi vào cuộc họp, mọi người đã bắt đầu thảo luận.",
+            "en": "When I joined the meeting, everyone had already started the discussion."
+          },
+          {
+            "vi": "A: Hôm qua bạn làm gì? B: Tôi đã kiểm tra API và cập nhật test case.",
+            "en": "A: What did you do yesterday? B: I tested the API and updated the test cases."
+          },
+          {
+            "vi": "A: Hôm nay bạn đang làm gì? B: Tôi đang điều tra lỗi timeout.",
+            "en": "A: What are you working on today? B: I'm investigating the timeout issue."
+          },
+          {
+            "vi": "A: Bạn đã hoàn thành migration chưa? B: Chưa, tôi vẫn đang kiểm tra dữ liệu.",
+            "en": "A: Have you finished the migration? B: Not yet. I'm still checking the data."
+          },
+          {
+            "vi": "A: Chúng ta có thể release hôm nay không? B: Có thể, nếu QA hoàn thành regression test.",
+            "en": "A: Can we release today? B: We can, if QA finishes the regression test."
+          },
+          {
+            "vi": "A: Tôi có nên đóng ticket không? B: Chưa, bạn nên đợi khách hàng xác nhận.",
+            "en": "A: Should I close the ticket? B: Not yet. You should wait for the customer to confirm."
+          },
+          {
+            "vi": "A: Lỗi có thể nằm ở đâu? B: Nó có thể nằm ở phần cache.",
+            "en": "A: Where could the issue be? B: It might be in the cache layer."
+          },
+          {
+            "vi": "A: Ai review những thay đổi này? B: Mỗi module owner review phần của mình.",
+            "en": "A: Who reviews these changes? B: Each module owner reviews their own part."
+          },
+          {
+            "vi": "A: Các test case đã pass chưa? B: Hầu hết đã pass, nhưng hai test vẫn đang fail.",
+            "en": "A: Have the test cases passed? B: Most of them have, but two tests are still failing."
+          },
+          {
+            "vi": "A: Bạn có cần tôi giúp không? B: Có, bạn có thể kiểm tra log production giúp tôi.",
+            "en": "A: Do you need any help? B: Yes. Could you check the production logs for me?"
+          },
+          {
+            "vi": "A: Bao giờ chúng ta sẽ deploy? B: Chúng ta sẽ deploy sau khi change request được approve.",
+            "en": "A: When will we deploy? B: We'll deploy after the change request is approved."
+          },
+          {
+            "vi": "A: Vì sao bạn bỏ lỡ stand-up? B: Tôi đang xử lý một incident khẩn cấp.",
+            "en": "A: Why did you miss the stand-up? B: I was handling an urgent incident."
+          },
+          {
+            "vi": "A: Service đã ổn định chưa? B: Rồi, nó đã chạy ổn định trong hai giờ.",
+            "en": "A: Is the service stable now? B: Yes. It has been running smoothly for two hours."
+          }
+        ]
+      },
+      {
+        "id": "day-3",
+        "title": "Sự biến đổi dạng thức của động từ",
+        "focus": "V-ing, to-V và phân từ trong code review và xử lý vấn đề.",
+        "sentences": [
+          {
+            "vi": "Debug lỗi không ổn định thường mất nhiều thời gian.",
+            "en": "Debugging an unstable issue usually takes a lot of time."
+          },
+          {
+            "vi": "Tôi thích giải quyết các vấn đề kỹ thuật khó.",
+            "en": "I enjoy solving difficult technical problems."
+          },
+          {
+            "vi": "Chúng tôi quyết định refactor module này.",
+            "en": "We decided to refactor this module."
+          },
+          {
+            "vi": "Tôi cần thêm validation cho trường này.",
+            "en": "I need to add validation to this field."
+          },
+          {
+            "vi": "Nhớ cập nhật trạng thái ticket nhé.",
+            "en": "Remember to update the ticket status."
+          },
+          {
+            "vi": "Hãy tránh thay đổi nhiều phần cùng lúc.",
+            "en": "Try to avoid changing too many things at once."
+          },
+          {
+            "vi": "Mục tiêu là giảm thời gian phản hồi xuống dưới một giây.",
+            "en": "The goal is to reduce the response time to under one second."
+          },
+          {
+            "vi": "Chúng ta cần tiếp tục theo dõi memory usage.",
+            "en": "We need to keep monitoring the memory usage."
+          },
+          {
+            "vi": "Tôi đề xuất thêm log vào bước này.",
+            "en": "I suggest adding a log at this step."
+          },
+          {
+            "vi": "Cảm ơn bạn đã giải thích luồng xử lý.",
+            "en": "Thanks for explaining the flow."
+          },
+          {
+            "vi": "Trước khi merge, hãy chạy test ở máy local.",
+            "en": "Before merging, please run the tests locally."
+          },
+          {
+            "vi": "Chúng ta cần thay đổi schema mà không làm hỏng dữ liệu cũ.",
+            "en": "We need to change the schema without breaking old data."
+          },
+          {
+            "vi": "Làm việc từ xa giúp tôi tập trung hơn vào buổi sáng.",
+            "en": "Working remotely helps me focus better in the morning."
+          },
+          {
+            "vi": "Review code thường xuyên giúp team phát hiện lỗi sớm.",
+            "en": "Reviewing code regularly helps the team catch issues early."
+          },
+          {
+            "vi": "Tôi có một ticket cần hoàn thành trước buổi demo.",
+            "en": "I have a ticket to finish before the demo."
+          },
+          {
+            "vi": "Chúng ta cần một script để dọn dữ liệu cũ.",
+            "en": "We need a script to clean up the old data."
+          },
+          {
+            "vi": "Chúng tôi không có đủ thời gian để kiểm tra toàn bộ flow.",
+            "en": "We don't have enough time to test the entire flow."
+          },
+          {
+            "vi": "Thay đổi này quá rủi ro để release hôm nay.",
+            "en": "This change is too risky to release today."
+          },
+          {
+            "vi": "Bản build đang bị fail đã chặn QA.",
+            "en": "The failing build has blocked QA."
+          },
+          {
+            "vi": "Lỗi được báo cáo hôm qua đã được tái hiện.",
+            "en": "The issue reported yesterday has been reproduced."
+          },
+          {
+            "vi": "Thông báo lỗi này khiến người dùng khó hiểu.",
+            "en": "This error message is confusing for users."
+          },
+          {
+            "vi": "Các developer đang bối rối vì requirement mới.",
+            "en": "The developers are confused by the new requirement."
+          },
+          {
+            "vi": "Service bị ảnh hưởng đã được restart.",
+            "en": "The affected service has been restarted."
+          },
+          {
+            "vi": "File cấu hình đã cập nhật đang ở trên staging.",
+            "en": "The updated configuration file is in staging."
+          },
+          {
+            "vi": "Index bị thiếu đang làm query chạy chậm.",
+            "en": "The missing index is making the query slow."
+          },
+          {
+            "vi": "Request bị chặn sẽ được thử lại tự động.",
+            "en": "The blocked request will be retried automatically."
+          },
+          {
+            "vi": "Job đang chạy sẽ hoàn tất sau vài phút.",
+            "en": "The running job will finish in a few minutes."
+          },
+          {
+            "vi": "Kết quả mong đợi phải bao gồm cả dữ liệu cũ.",
+            "en": "The expected result should include the old data as well."
+          },
+          {
+            "vi": "A: Hôm nay bạn định làm gì? B: Tôi định sửa bug và viết thêm test.",
+            "en": "A: What are you planning to do today? B: I'm planning to fix the bug and write more tests."
+          },
+          {
+            "vi": "A: Bạn đã thử restart service chưa? B: Rồi, nhưng restart không giải quyết được vấn đề.",
+            "en": "A: Have you tried restarting the service? B: Yes, but restarting it didn't solve the problem."
+          },
+          {
+            "vi": "A: Tại sao chúng ta cần refactor? B: Để làm cho code dễ đọc và dễ test hơn.",
+            "en": "A: Why do we need to refactor it? B: To make the code easier to read and test."
+          },
+          {
+            "vi": "A: PR đã sẵn sàng chưa? B: Gần rồi. Tôi cần xử lý một comment nữa.",
+            "en": "A: Is the PR ready? B: Almost. I need to address one more comment."
+          },
+          {
+            "vi": "A: Bạn thấy phần code được cập nhật thế nào? B: Nó rõ ràng hơn và không còn logic bị lặp.",
+            "en": "A: What do you think of the updated code? B: It's clearer and no longer has duplicated logic."
+          },
+          {
+            "vi": "A: Có đáng để thêm cache không? B: Tôi nghĩ nên đo hiệu năng trước.",
+            "en": "A: Is adding a cache worth it? B: I think we should measure the performance first."
+          },
+          {
+            "vi": "A: Vì sao QA chưa test? B: Môi trường đang được bảo trì.",
+            "en": "A: Why hasn't QA tested it yet? B: The environment is being maintained."
+          },
+          {
+            "vi": "A: Bạn có thể giúp tôi tìm nguyên nhân không? B: Được, hãy bắt đầu bằng việc kiểm tra log.",
+            "en": "A: Can you help me find the root cause? B: Sure. Let's start by checking the logs."
+          },
+          {
+            "vi": "A: Đây có phải response mong đợi không? B: Không, trường status bị thiếu.",
+            "en": "A: Is this the expected response? B: No. The status field is missing."
+          },
+          {
+            "vi": "A: Tôi có thể merge thay đổi này không? B: Hãy đợi security review xong.",
+            "en": "A: Can I merge this change? B: Please wait for the security review to finish."
+          },
+          {
+            "vi": "A: Điều gì khiến bạn lo lắng? B: Số request bị fail đang tăng lên.",
+            "en": "A: What's worrying you? B: The increasing number of failed requests."
+          },
+          {
+            "vi": "A: Cảm ơn bạn đã ở lại xử lý incident. B: Không có gì. Khôi phục service là ưu tiên của chúng ta.",
+            "en": "A: Thanks for staying to handle the incident. B: No problem. Restoring the service is our priority."
+          }
+        ]
+      },
+      {
+        "id": "day-4",
+        "title": "Vai trò của tính từ và trạng từ",
+        "focus": "lượng từ, mức độ và so sánh khi phân tích requirement hoặc trade-off.",
+        "sentences": [
+          {
+            "vi": "Chúng ta còn một ít thời gian trước buổi demo.",
+            "en": "We have a little time before the demo."
+          },
+          {
+            "vi": "Có vài comment cần được xử lý.",
+            "en": "There are a few comments to address."
+          },
+          {
+            "vi": "Nhiều người dùng đã báo cùng một lỗi.",
+            "en": "Many users have reported the same issue."
+          },
+          {
+            "vi": "Chúng ta không có nhiều thông tin về incident này.",
+            "en": "We don't have much information about this incident."
+          },
+          {
+            "vi": "Rất ít request bị ảnh hưởng.",
+            "en": "Few requests were affected."
+          },
+          {
+            "vi": "Hiện tại có rất ít lưu lượng trên hệ thống.",
+            "en": "There is little traffic on the system right now."
+          },
+          {
+            "vi": "Chúng ta cần thêm một vài test case.",
+            "en": "We need a few more test cases."
+          },
+          {
+            "vi": "Migration này cần khá nhiều thời gian.",
+            "en": "This migration requires quite a lot of time."
+          },
+          {
+            "vi": "Không còn nhiều bộ nhớ trên server.",
+            "en": "There isn't much memory left on the server."
+          },
+          {
+            "vi": "Có quá nhiều thay đổi trong một pull request.",
+            "en": "There are too many changes in one pull request."
+          },
+          {
+            "vi": "Requirement hiện tại chưa đủ rõ để estimate.",
+            "en": "The current requirement isn't clear enough to estimate."
+          },
+          {
+            "vi": "Task này quá lớn để hoàn thành trong một sprint.",
+            "en": "This task is too large to finish in one sprint."
+          },
+          {
+            "vi": "Service phản hồi đủ nhanh cho nhu cầu hiện tại.",
+            "en": "The service responds quickly enough for the current needs."
+          },
+          {
+            "vi": "Log quá dài nên khó đọc trong terminal.",
+            "en": "The log is so long that it's hard to read in the terminal."
+          },
+          {
+            "vi": "Chúng ta deploy quá sớm nên chưa phát hiện được lỗi.",
+            "en": "We deployed so early that we didn't catch the issue."
+          },
+          {
+            "vi": "Tôi đã giải thích vấn đề đủ rõ để mọi người hiểu.",
+            "en": "I explained the issue clearly enough for everyone to understand."
+          },
+          {
+            "vi": "Query chạy quá chậm để dùng cho báo cáo thời gian thực.",
+            "en": "The query runs too slowly for a real-time report."
+          },
+          {
+            "vi": "Thay đổi đủ nhỏ để release trong hôm nay.",
+            "en": "The change is small enough to release today."
+          },
+          {
+            "vi": "Cuộc họp quá dài nên chúng tôi không kịp chốt giải pháp.",
+            "en": "The meeting was so long that we didn't have time to finalize the solution."
+          },
+          {
+            "vi": "Tài liệu được viết đủ đơn giản để người mới làm theo.",
+            "en": "The document is written simply enough for a new team member to follow."
+          },
+          {
+            "vi": "Phương án A rẻ hơn phương án B.",
+            "en": "Option A is cheaper than option B."
+          },
+          {
+            "vi": "Cách mới an toàn hơn nhưng triển khai chậm hơn.",
+            "en": "The new approach is safer but slower to implement."
+          },
+          {
+            "vi": "Đây là bug nghiêm trọng nhất trong sprint.",
+            "en": "This is the most serious bug in the sprint."
+          },
+          {
+            "vi": "Bản release mới ổn định hơn bản trước.",
+            "en": "The new release is more stable than the previous one."
+          },
+          {
+            "vi": "API này không nhanh bằng API cũ.",
+            "en": "This API isn't as fast as the old one."
+          },
+          {
+            "vi": "Database mới xử lý số request gấp đôi database cũ.",
+            "en": "The new database handles twice as many requests as the old one."
+          },
+          {
+            "vi": "Đây là cách đơn giản nhất để giải quyết vấn đề.",
+            "en": "This is the simplest way to solve the problem."
+          },
+          {
+            "vi": "Ước tính mới sát thực tế hơn.",
+            "en": "The new estimate is closer to the actual effort."
+          },
+          {
+            "vi": "Team backend có ít blocker hơn team frontend.",
+            "en": "The backend team has fewer blockers than the frontend team."
+          },
+          {
+            "vi": "Càng có nhiều log, chúng ta càng dễ tìm nguyên nhân.",
+            "en": "The more logs we have, the easier it is to find the root cause."
+          },
+          {
+            "vi": "Đây là giải pháp ít rủi ro nhất mà chúng ta có.",
+            "en": "This is the least risky solution we have."
+          },
+          {
+            "vi": "A: Chúng ta còn bao nhiêu thời gian? B: Chỉ còn một ít thời gian trước khi maintenance bắt đầu.",
+            "en": "A: How much time do we have? B: Only a little time before the maintenance starts."
+          },
+          {
+            "vi": "A: Có nhiều người dùng bị ảnh hưởng không? B: Không, chỉ có vài người báo lỗi.",
+            "en": "A: Were many users affected? B: No. Only a few users reported the issue."
+          },
+          {
+            "vi": "A: Requirement đã đủ rõ chưa? B: Chưa, chúng ta cần thêm một vài ví dụ.",
+            "en": "A: Is the requirement clear enough? B: Not yet. We need a few more examples."
+          },
+          {
+            "vi": "A: Tại sao chưa thể release? B: Thay đổi này quá lớn để kiểm tra trong hôm nay.",
+            "en": "A: Why can't we release yet? B: This change is too large to test today."
+          },
+          {
+            "vi": "A: Cách nào tốt hơn? B: Cách thứ hai dễ bảo trì hơn.",
+            "en": "A: Which approach is better? B: The second approach is easier to maintain."
+          },
+          {
+            "vi": "A: Service mới nhanh hơn bao nhiêu? B: Nó nhanh gần gấp đôi trong bài load test.",
+            "en": "A: How much faster is the new service? B: It was almost twice as fast in the load test."
+          },
+          {
+            "vi": "A: Incident nào cần ưu tiên? B: Incident thanh toán là nghiêm trọng nhất.",
+            "en": "A: Which incident should we prioritize? B: The payment incident is the most serious one."
+          },
+          {
+            "vi": "A: Bạn có đủ dữ liệu để phân tích không? B: Chưa, hiện tại có quá ít request mẫu.",
+            "en": "A: Do you have enough data to analyze it? B: Not yet. There are too few sample requests right now."
+          },
+          {
+            "vi": "A: Tài liệu mới thế nào? B: Nó rõ hơn và ngắn hơn bản cũ.",
+            "en": "A: How's the new document? B: It's clearer and shorter than the old one."
+          },
+          {
+            "vi": "A: Chúng ta có thể giảm scope không? B: Có, bỏ báo cáo nâng cao là lựa chọn đơn giản nhất.",
+            "en": "A: Can we reduce the scope? B: Yes. Dropping the advanced report is the simplest option."
+          },
+          {
+            "vi": "A: Vì sao query này chậm? B: Nó đang đọc quá nhiều dòng.",
+            "en": "A: Why is this query slow? B: It's reading too many rows."
+          },
+          {
+            "vi": "A: Estimate mới có tốt hơn không? B: Có, nó thực tế hơn estimate ban đầu.",
+            "en": "A: Is the new estimate better? B: Yes. It's more realistic than the original one."
+          },
+          {
+            "vi": "A: Chúng ta có thể xử lý nhanh hơn không? B: Có, càng chia nhỏ task thì càng dễ làm song song.",
+            "en": "A: Can we move faster? B: Yes. The smaller the tasks are, the easier they are to work on in parallel."
+          },
+          {
+            "vi": "A: Team nào bận hơn tuần này? B: Team operations bận hơn vì có nhiều deployment hơn.",
+            "en": "A: Which team is busier this week? B: The operations team is busier because there are more deployments."
+          }
+        ]
+      },
+      {
+        "id": "day-5",
+        "title": "Chủ ngữ giả It và There",
+        "focus": "trình bày nhận định, tình trạng hệ thống, cuộc họp và deployment.",
+        "sentences": [
+          {
+            "vi": "Việc chạy smoke test sau khi deploy rất quan trọng.",
+            "en": "It is important to run a smoke test after deployment."
+          },
+          {
+            "vi": "Rất dễ bỏ sót lỗi này khi test thủ công.",
+            "en": "It is easy to miss this bug during manual testing."
+          },
+          {
+            "vi": "Rất khó thay đổi schema mà không có downtime.",
+            "en": "It is difficult to change the schema without downtime."
+          },
+          {
+            "vi": "Chúng ta có thể hoàn thành hotfix trong hôm nay.",
+            "en": "It is possible for us to finish the hotfix today."
+          },
+          {
+            "vi": "Rõ ràng là requirement cần được làm rõ thêm.",
+            "en": "It is clear that the requirement needs more clarification."
+          },
+          {
+            "vi": "Có vẻ như lỗi chỉ xảy ra trên mobile.",
+            "en": "It seems that the issue only happens on mobile."
+          },
+          {
+            "vi": "Có vẻ pipeline đã bị kẹt.",
+            "en": "It looks like the pipeline is stuck."
+          },
+          {
+            "vi": "Chúng tôi mất hai giờ để tìm ra nguyên nhân.",
+            "en": "It took us two hours to find the root cause."
+          },
+          {
+            "vi": "Sẽ mất khoảng một ngày để kiểm tra migration.",
+            "en": "It will take about a day to test the migration."
+          },
+          {
+            "vi": "Việc xem demo trước buổi họp rất hữu ích.",
+            "en": "It was useful to watch the demo before the meeting."
+          },
+          {
+            "vi": "Sẽ an toàn hơn nếu chúng ta release vào sáng mai.",
+            "en": "It would be safer to release tomorrow morning."
+          },
+          {
+            "vi": "Hóa ra cấu hình sai là nguyên nhân của lỗi.",
+            "en": "It turned out that a bad configuration caused the issue."
+          },
+          {
+            "vi": "Có một lỗi trong bước validation.",
+            "en": "There is an error in the validation step."
+          },
+          {
+            "vi": "Có ba task đang chờ review.",
+            "en": "There are three tasks waiting for review."
+          },
+          {
+            "vi": "Không có downtime trong lần release trước.",
+            "en": "There was no downtime during the last release."
+          },
+          {
+            "vi": "Có vài request bị fail trong đợt load test.",
+            "en": "There were a few failed requests during the load test."
+          },
+          {
+            "vi": "Sẽ có một cuộc họp ngắn sau stand-up.",
+            "en": "There will be a short meeting after the stand-up."
+          },
+          {
+            "vi": "Đã có một thay đổi trong acceptance criteria.",
+            "en": "There has been a change in the acceptance criteria."
+          },
+          {
+            "vi": "Đã có vài phản hồi tích cực từ người dùng.",
+            "en": "There have been a few positive comments from users."
+          },
+          {
+            "vi": "Có vẻ có sự chậm trễ trong quá trình đồng bộ.",
+            "en": "There seems to be a delay in the sync process."
+          },
+          {
+            "vi": "Không cần restart toàn bộ hệ thống.",
+            "en": "There is no need to restart the entire system."
+          },
+          {
+            "vi": "Vẫn còn đủ thời gian để chạy regression test.",
+            "en": "There is still enough time to run the regression test."
+          },
+          {
+            "vi": "A: Có khó tái hiện lỗi không? B: Có, rất khó vì nó chỉ thỉnh thoảng mới xảy ra.",
+            "en": "A: Is it hard to reproduce the bug? B: Yes. It's difficult because it only happens occasionally."
+          },
+          {
+            "vi": "A: Có blocker nào không? B: Có một blocker liên quan đến quyền database.",
+            "en": "A: Are there any blockers? B: Yes. There's one blocker related to database access."
+          },
+          {
+            "vi": "A: Mất bao lâu để deploy? B: Thường mất khoảng mười lăm phút.",
+            "en": "A: How long does it take to deploy? B: It usually takes about fifteen minutes."
+          },
+          {
+            "vi": "A: Có thay đổi nào trong kế hoạch không? B: Có, sẽ có thêm một vòng kiểm thử.",
+            "en": "A: Is there any change to the plan? B: Yes. There will be one more round of testing."
+          },
+          {
+            "vi": "A: Có an toàn để merge không? B: Có vẻ an toàn, nhưng hãy đợi CI hoàn tất.",
+            "en": "A: Is it safe to merge? B: It looks safe, but let's wait for CI to finish."
+          },
+          {
+            "vi": "A: Có ai trực tối nay không? B: Có hai người trong team operations.",
+            "en": "A: Is anyone on call tonight? B: Yes. There are two people from the operations team."
+          },
+          {
+            "vi": "A: Có cần thêm server không? B: Chưa rõ cho đến khi chúng ta có kết quả load test.",
+            "en": "A: Is it necessary to add another server? B: It's not clear until we have the load test results."
+          },
+          {
+            "vi": "A: Có chuyện gì trong buổi demo? B: Có một lỗi nhỏ, nhưng nhìn chung mọi thứ ổn.",
+            "en": "A: What happened during the demo? B: There was a minor issue, but overall it went well."
+          },
+          {
+            "vi": "A: Việc sửa hôm nay có thực tế không? B: Có thể, nếu không có vấn đề mới.",
+            "en": "A: Is it realistic to fix it today? B: It's possible if there are no new issues."
+          },
+          {
+            "vi": "A: Còn comment nào chưa xử lý không? B: Có, vẫn còn hai comment về security.",
+            "en": "A: Are there any unresolved comments? B: Yes. There are still two security comments."
+          }
+        ]
+      },
+      {
+        "id": "day-6",
+        "title": "Liên từ và các loại mệnh đề",
+        "focus": "diễn đạt ý phức tạp trong phối hợp nhóm, requirement, incident và thuyết trình.",
+        "sentences": [
+          {
+            "vi": "Tôi đã sửa bug và thêm một test case.",
+            "en": "I fixed the bug and added a test case."
+          },
+          {
+            "vi": "API hoạt động, nhưng response vẫn còn chậm.",
+            "en": "The API works, but the response is still slow."
+          },
+          {
+            "vi": "Pipeline bị fail, vì vậy tôi chưa thể deploy.",
+            "en": "The pipeline failed, so I couldn't deploy."
+          },
+          {
+            "vi": "Chúng ta có thể rollback hoặc sửa trực tiếp.",
+            "en": "We can roll back or fix it directly."
+          },
+          {
+            "vi": "Cả developer và QA đều đã xác nhận bản sửa.",
+            "en": "Both the developer and QA have confirmed the fix."
+          },
+          {
+            "vi": "Chúng ta sẽ release vào thứ Năm hoặc thứ Sáu.",
+            "en": "We'll release either on Thursday or on Friday."
+          },
+          {
+            "vi": "Cả frontend lẫn backend đều không gây ra lỗi này.",
+            "en": "Neither the frontend nor the backend is causing this issue."
+          },
+          {
+            "vi": "Thay đổi này không chỉ tăng tốc độ mà còn giảm memory usage.",
+            "en": "This change not only improves performance but also reduces memory usage."
+          },
+          {
+            "vi": "Tôi nghĩ rằng giải pháp này đủ an toàn.",
+            "en": "I think that this solution is safe enough."
+          },
+          {
+            "vi": "Chúng ta cần xác nhận liệu dữ liệu cũ có còn hợp lệ không.",
+            "en": "We need to confirm whether the old data is still valid."
+          },
+          {
+            "vi": "Điều khách hàng cần là một báo cáo đơn giản hơn.",
+            "en": "What the customer needs is a simpler report."
+          },
+          {
+            "vi": "Tôi không hiểu vì sao job này chạy hai lần.",
+            "en": "I don't understand why this job ran twice."
+          },
+          {
+            "vi": "Hãy cho tôi biết khi nào bạn sẵn sàng review.",
+            "en": "Let me know when you're ready to review it."
+          },
+          {
+            "vi": "Chúng ta chưa quyết định sẽ lưu file ở đâu.",
+            "en": "We haven't decided where we'll store the files."
+          },
+          {
+            "vi": "Tôi sẽ trình bày cách service xử lý request.",
+            "en": "I'll explain how the service handles the request."
+          },
+          {
+            "vi": "Chúng ta cần biết ai sẽ chịu trách nhiệm hỗ trợ sau release.",
+            "en": "We need to know who will be responsible for post-release support."
+          },
+          {
+            "vi": "Tin tốt là không có dữ liệu nào bị mất.",
+            "en": "The good news is that no data was lost."
+          },
+          {
+            "vi": "Engineer đã phát hiện lỗi đang giúp xử lý incident.",
+            "en": "The engineer who found the bug is helping with the incident."
+          },
+          {
+            "vi": "Ticket mà bạn giao cho tôi cần thêm thông tin.",
+            "en": "The ticket that you assigned to me needs more information."
+          },
+          {
+            "vi": "Service xử lý notification đang bị quá tải.",
+            "en": "The service that handles notifications is overloaded."
+          },
+          {
+            "vi": "Đây là cuộc họp mà chúng ta sẽ chốt release plan.",
+            "en": "This is the meeting where we'll finalize the release plan."
+          },
+          {
+            "vi": "Tôi đã tìm ra lý do vì sao request bị fail.",
+            "en": "I found the reason why the request failed."
+          },
+          {
+            "vi": "Thứ Sáu là ngày chúng ta sẽ hoàn tất regression test.",
+            "en": "Friday is the day when we'll finish the regression test."
+          },
+          {
+            "vi": "Tài liệu mà tôi đang đọc chưa được cập nhật.",
+            "en": "The document that I'm reading hasn't been updated."
+          },
+          {
+            "vi": "Những khách hàng bị ảnh hưởng đã nhận được thông báo.",
+            "en": "The customers who were affected have received an update."
+          },
+          {
+            "vi": "Tính năng có scope thay đổi cần được estimate lại.",
+            "en": "The feature whose scope changed needs to be estimated again."
+          },
+          {
+            "vi": "Tôi chưa thể bắt đầu vì requirement chưa sẵn sàng.",
+            "en": "I can't start yet because the requirement isn't ready."
+          },
+          {
+            "vi": "Mặc dù test đã pass, chúng ta vẫn cần review log.",
+            "en": "Although the tests passed, we still need to review the logs."
+          },
+          {
+            "vi": "Nếu CPU tiếp tục tăng, chúng ta sẽ scale service.",
+            "en": "If the CPU usage keeps rising, we'll scale the service."
+          },
+          {
+            "vi": "Chúng ta không nên release trừ khi tất cả test quan trọng đều pass.",
+            "en": "We shouldn't release unless all critical tests pass."
+          },
+          {
+            "vi": "Trước khi bắt đầu demo, tôi sẽ giới thiệu nhanh về tính năng.",
+            "en": "Before the demo starts, I'll give a quick overview of the feature."
+          },
+          {
+            "vi": "Sau khi khách hàng xác nhận, chúng ta sẽ đóng ticket.",
+            "en": "After the customer confirms the fix, we'll close the ticket."
+          },
+          {
+            "vi": "Trong khi tôi kiểm tra backend, bạn có thể kiểm tra giao diện.",
+            "en": "While I check the backend, you can test the UI."
+          },
+          {
+            "vi": "Mỗi khi deploy, chúng ta đều theo dõi error rate.",
+            "en": "Whenever we deploy, we monitor the error rate."
+          },
+          {
+            "vi": "Tôi sẽ cập nhật cho bạn ngay khi có kết quả.",
+            "en": "I'll update you as soon as I have the result."
+          },
+          {
+            "vi": "Vì scope đã tăng, chúng ta cần điều chỉnh timeline.",
+            "en": "Since the scope has increased, we need to adjust the timeline."
+          },
+          {
+            "vi": "A: Bạn đã sửa bug và thêm test chưa? B: Tôi đã sửa bug nhưng chưa viết xong test.",
+            "en": "A: Have you fixed the bug and added the test? B: I've fixed the bug, but I haven't finished the test yet."
+          },
+          {
+            "vi": "A: Chúng ta nên rollback hay đợi hotfix? B: Hãy rollback vì hotfix chưa được kiểm tra.",
+            "en": "A: Should we roll back or wait for the hotfix? B: Let's roll back because the hotfix hasn't been tested."
+          },
+          {
+            "vi": "A: Bạn có biết điều gì làm pipeline bị fail không? B: Có, một secret đã hết hạn.",
+            "en": "A: Do you know what caused the pipeline to fail? B: Yes. One of the secrets expired."
+          },
+          {
+            "vi": "A: Khi nào chúng ta có thể bắt đầu? B: Ngay khi product owner xác nhận requirement.",
+            "en": "A: When can we start? B: As soon as the product owner confirms the requirement."
+          },
+          {
+            "vi": "A: Ai là người có thể approve thay đổi database? B: Tech lead phụ trách module này có thể approve.",
+            "en": "A: Who can approve the database change? B: The tech lead who owns this module can approve it."
+          },
+          {
+            "vi": "A: Bạn có thể giải thích cách tái hiện lỗi không? B: Nó xảy ra khi người dùng bấm nút hai lần.",
+            "en": "A: Can you explain how to reproduce the bug? B: It happens when the user clicks the button twice."
+          },
+          {
+            "vi": "A: Vì sao release bị hoãn? B: Vì một test quan trọng vẫn đang fail.",
+            "en": "A: Why was the release delayed? B: Because one critical test is still failing."
+          },
+          {
+            "vi": "A: Đây có phải dashboard mà operations đang dùng không? B: Đúng, đây là nơi họ theo dõi error rate.",
+            "en": "A: Is this the dashboard that operations uses? B: Yes. This is where they monitor the error rate."
+          },
+          {
+            "vi": "A: Nếu deployment thất bại thì sao? B: Chúng ta sẽ rollback và điều tra nguyên nhân.",
+            "en": "A: What if the deployment fails? B: We'll roll back and investigate the root cause."
+          },
+          {
+            "vi": "A: Bạn có thể tham gia buổi review không? B: Có, mặc dù tôi có một cuộc họp ngay trước đó.",
+            "en": "A: Can you join the review? B: Yes, although I have another meeting right before it."
+          },
+          {
+            "vi": "A: Chúng ta đã thống nhất những gì? B: Chúng ta thống nhất rằng bảo mật quan trọng hơn tốc độ release.",
+            "en": "A: What did we agree on? B: We agreed that security is more important than release speed."
+          },
+          {
+            "vi": "A: Đây có phải người đã báo incident không? B: Đúng, cô ấy là khách hàng đã thấy lỗi đầu tiên.",
+            "en": "A: Is this the person who reported the incident? B: Yes. She's the customer who first noticed the issue."
+          },
+          {
+            "vi": "A: Tôi nên làm gì trong khi chờ quyền truy cập? B: Bạn có thể cập nhật tài liệu hoặc chuẩn bị test case.",
+            "en": "A: What should I do while I'm waiting for access? B: You can update the documentation or prepare the test cases."
+          },
+          {
+            "vi": "A: Khi nào chúng ta đóng incident? B: Sau khi metrics ổn định và khách hàng xác nhận.",
+            "en": "A: When will we close the incident? B: After the metrics are stable and the customer confirms the recovery."
+          },
+          {
+            "vi": "A: Có điều gì khác team cần biết không? B: Có, bản release không chỉ sửa bug mà còn cải thiện logging.",
+            "en": "A: Is there anything else the team should know? B: Yes. The release not only fixes the bug but also improves logging."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unit-3",
+    "title": "Unit 3",
+    "days": [
+      {
+        "id": "day-1",
+        "title": "Trả lời phỏng vấn: nói về project của mình",
+        "focus": "Giới thiệu bản thân · Mở đầu khi kể về một project · Vai trò của mình · Tech stack và lý do chọn · Thử thách và cách giải quyết · Kết quả và bài học · Khi cần thời gian nghĩ hoặc chưa biết",
+        "sentences": [
+          {
+            "vi": "Mình là software engineer, chủ yếu làm backend.",
+            "en": "I’m a software engineer, mostly on the backend side."
+          },
+          {
+            "vi": "Mình chủ yếu làm với .NET.",
+            "en": "I mainly work with .NET."
+          },
+          {
+            "vi": "Mình có khoảng bốn năm kinh nghiệm.",
+            "en": "I’ve got about four years of experience."
+          },
+          {
+            "vi": "Mình chủ yếu làm backend, nhưng cũng có làm một ít frontend và DevOps.",
+            "en": "I mostly do backend, but I’ve also done some frontend and DevOps work."
+          },
+          {
+            "vi": "Mình từng làm cả hệ thống legacy lẫn dự án mới hoàn toàn.",
+            "en": "I’ve worked on both legacy systems and brand-new projects."
+          },
+          {
+            "vi": "Hiện tại mình đang làm...",
+            "en": "Right now I’m working on..."
+          },
+          {
+            "vi": "Mình vẫn đang phát triển, và đang cố tư duy giống một senior hơn.",
+            "en": "I’m still growing, and I’m trying to think more like a senior engineer."
+          },
+          {
+            "vi": "Được, để mình kể về một project gần đây.",
+            "en": "Sure, let me tell you about a recent project."
+          },
+          {
+            "vi": "Đây là hệ thống giúp người dùng...",
+            "en": "It’s a system that helps users to..."
+          },
+          {
+            "vi": "Mục tiêu chính là...",
+            "en": "The main goal was to..."
+          },
+          {
+            "vi": "Đây là dự án mới hoàn toàn, nên bọn mình làm từ đầu.",
+            "en": "It was a greenfield project, so we built everything from scratch."
+          },
+          {
+            "vi": "Đây là hệ thống legacy, nên mỗi thay đổi đều phải cẩn thận.",
+            "en": "It was a legacy system, so we had to be careful with every change."
+          },
+          {
+            "vi": "Team khoảng năm người.",
+            "en": "There were about five of us on the team."
+          },
+          {
+            "vi": "Hệ thống chạy production được khoảng một năm rồi.",
+            "en": "It’s been running in production for about a year."
+          },
+          {
+            "vi": "Mình chủ yếu phụ trách backend.",
+            "en": "I was mainly responsible for the backend."
+          },
+          {
+            "vi": "Mình phụ trách API và thiết kế database.",
+            "en": "I was in charge of the API and the database design."
+          },
+          {
+            "vi": "Mình phụ trách module đó từ đầu đến cuối.",
+            "en": "I owned that module from start to finish."
+          },
+          {
+            "vi": "Mình không phải lead, nhưng mình đưa ra khá nhiều quyết định kỹ thuật cho phần của mình.",
+            "en": "I wasn’t the lead, but I made a lot of the technical decisions for my part."
+          },
+          {
+            "vi": "Mình làm việc sát với team frontend và BA.",
+            "en": "I worked closely with the frontend team and the BA."
+          },
+          {
+            "vi": "Mình cũng dựng luôn pipeline CI/CD.",
+            "en": "I also set up the CI/CD pipeline."
+          },
+          {
+            "vi": "Mình review code và hỗ trợ các bạn mới.",
+            "en": "I did code reviews and helped the newer members."
+          },
+          {
+            "vi": "Bọn mình dùng .NET với SQL Server.",
+            "en": "We used .NET with SQL Server."
+          },
+          {
+            "vi": "Bọn mình chọn X vì...",
+            "en": "We went with X because..."
+          },
+          {
+            "vi": "Lý do chính là cả team đã quen với nó.",
+            "en": "The main reason was that the team already knew it."
+          },
+          {
+            "vi": "Nó phù hợp với bài toán của bọn mình.",
+            "en": "It was a good fit for our use case."
+          },
+          {
+            "vi": "Bọn mình xem vài lựa chọn, và cuối cùng chọn...",
+            "en": "We looked at a couple of options, and ended up going with..."
+          },
+          {
+            "vi": "Bọn mình dùng message queue cho các tác vụ nặng.",
+            "en": "We used a message queue for the heavy tasks."
+          },
+          {
+            "vi": "Bọn mình dùng background job cho những việc như gửi mail và tạo báo cáo.",
+            "en": "We used background jobs for things like sending emails and generating reports."
+          },
+          {
+            "vi": "Thử thách lớn nhất là...",
+            "en": "The biggest challenge was..."
+          },
+          {
+            "vi": "Bọn mình gặp vấn đề hiệu năng khi...",
+            "en": "We ran into performance issues when..."
+          },
+          {
+            "vi": "Việc đó khá khó vì code cũ không có test.",
+            "en": "It was tricky because the old code had no tests."
+          },
+          {
+            "vi": "Đầu tiên, mình tìm xem điểm nghẽn nằm ở đâu.",
+            "en": "First, I tried to figure out where the bottleneck was."
+          },
+          {
+            "vi": "Query chạy rất chậm, nên mình xem execution plan.",
+            "en": "The query was really slow, so I checked the execution plan."
+          },
+          {
+            "vi": "Mình chia vấn đề thành những phần nhỏ hơn.",
+            "en": "I broke the problem down into smaller pieces."
+          },
+          {
+            "vi": "Cuối cùng, bọn mình giải quyết bằng cách...",
+            "en": "In the end, we solved it by..."
+          },
+          {
+            "vi": "Bọn mình migrate từng bước thay vì làm một lần.",
+            "en": "We migrated step by step instead of all at once."
+          },
+          {
+            "vi": "Ban đầu bọn mình không đồng ý với nhau, nhưng sau khi trao đổi thì thống nhất.",
+            "en": "We didn’t agree at first, but we talked it through."
+          },
+          {
+            "vi": "Hệ thống lên production mà không có vấn đề lớn.",
+            "en": "It went live without any major issues."
+          },
+          {
+            "vi": "Nó giảm thời gian phản hồi từ X xuống Y.",
+            "en": "It cut the response time from X to Y."
+          },
+          {
+            "vi": "Nó giúp team tiết kiệm rất nhiều công việc thủ công.",
+            "en": "It saved the team a lot of manual work."
+          },
+          {
+            "vi": "Phản hồi từ người dùng khá tích cực.",
+            "en": "The feedback from users was pretty positive."
+          },
+          {
+            "vi": "Nhìn lại, mình sẽ viết test nhiều hơn ngay từ đầu.",
+            "en": "Looking back, I’d write more tests from the start."
+          },
+          {
+            "vi": "Nếu làm lại, mình sẽ...",
+            "en": "If I did it again, I’d..."
+          },
+          {
+            "vi": "Một điều mình học được là...",
+            "en": "One thing I learned is..."
+          },
+          {
+            "vi": "Mình học được rất nhiều từ project đó.",
+            "en": "I learned a lot from that project."
+          },
+          {
+            "vi": "Câu hỏi hay đấy. Cho mình một chút để nghĩ.",
+            "en": "That’s a good question. Give me a second to think."
+          },
+          {
+            "vi": "Xin lỗi, anh/chị nhắc lại giúp mình được không?",
+            "en": "Sorry, could you repeat that?"
+          },
+          {
+            "vi": "Anh/chị diễn đạt lại câu hỏi giúp mình được không?",
+            "en": "Could you rephrase the question?"
+          },
+          {
+            "vi": "Mình chưa dùng cái đó ở production, nhưng mình biết những điều cơ bản.",
+            "en": "I haven’t used that in production, but I know the basics."
+          },
+          {
+            "vi": "Mình không chắc 100%, nhưng mình đoán là...",
+            "en": "I’m not 100% sure, but my guess is..."
+          },
+          {
+            "vi": "Mình chưa làm với cái đó, nhưng mình sẵn sàng học.",
+            "en": "I haven’t worked with that, but I’d be happy to learn."
+          }
+        ]
+      },
+      {
+        "id": "day-2",
+        "title": "Mở đầu cuộc trao đổi",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Anh có chút thời gian không?",
+            "en": "Hey, got a sec?"
+          },
+          {
+            "vi": "Em hỏi nhanh một câu.",
+            "en": "Quick question."
+          },
+          {
+            "vi": "Em hỏi anh chút được không?",
+            "en": "Can I ask you something?"
+          },
+          {
+            "vi": "Giờ có tiện không anh?",
+            "en": "Is now a good time?"
+          },
+          {
+            "vi": "Việc này không gấp đâu.",
+            "en": "No rush on this."
+          },
+          {
+            "vi": "Xin lỗi đã làm phiền anh.",
+            "en": "Sorry to bug you."
+          },
+          {
+            "vi": "Mình gọi nhanh một cuộc được không?",
+            "en": "Can we hop on a quick call?"
+          }
+        ]
+      },
+      {
+        "id": "day-3",
+        "title": "Làm rõ yêu cầu",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Ý anh cụ thể là gì?",
+            "en": "What do you mean by that?"
+          },
+          {
+            "vi": "Anh giải thích qua cho em được không?",
+            "en": "Can you walk me through it?"
+          },
+          {
+            "vi": "Anh cho em một ví dụ được không?",
+            "en": "Can you give me an example?"
+          },
+          {
+            "vi": "Kết quả mong muốn ở đây là gì?",
+            "en": "What’s the expected behavior here?"
+          },
+          {
+            "vi": "Mình nên xử lý trường hợp này thế nào?",
+            "en": "How should we handle this case?"
+          },
+          {
+            "vi": "Cái này có nằm trong phạm vi không?",
+            "en": "Is this in scope?"
+          },
+          {
+            "vi": "Đây là bắt buộc hay có thì tốt?",
+            "en": "Is this a must-have or a nice-to-have?"
+          },
+          {
+            "vi": "Còn gì em cần biết nữa không?",
+            "en": "Is there anything else I should know?"
+          },
+          {
+            "vi": "Vậy về cơ bản, mình cần...",
+            "en": "So basically, we need to..."
+          },
+          {
+            "vi": "Để em xác nhận lại là em hiểu đúng.",
+            "en": "Let me make sure I got this right."
+          },
+          {
+            "vi": "Nếu em sai thì anh chỉnh giúp nhé, nhưng...",
+            "en": "Correct me if I’m wrong, but..."
+          },
+          {
+            "vi": "À, em hiểu rồi.",
+            "en": "Ah, okay, that makes sense."
+          },
+          {
+            "vi": "Em hiểu rồi, cảm ơn anh.",
+            "en": "Got it, thanks."
+          }
+        ]
+      },
+      {
+        "id": "day-4",
+        "title": "Nêu ý kiến và đề xuất",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Em nghĩ mình có thể...",
+            "en": "I think we could..."
+          },
+          {
+            "vi": "Cá nhân em sẽ chọn...",
+            "en": "Personally, I’d go with..."
+          },
+          {
+            "vi": "Em nghiêng về cách này hơn.",
+            "en": "I’d lean towards this one."
+          },
+          {
+            "vi": "Hay là mình...?",
+            "en": "What if we...?"
+          },
+          {
+            "vi": "Một cách khác là...",
+            "en": "Another option is to..."
+          },
+          {
+            "vi": "Mình làm đơn giản trước, sau cải thiện thêm.",
+            "en": "Let’s start simple and improve it later."
+          },
+          {
+            "vi": "Em thấy mình đang làm phức tạp hóa vấn đề.",
+            "en": "I feel like we’re overcomplicating this."
+          },
+          {
+            "vi": "Mình có thể chia thành các task nhỏ hơn.",
+            "en": "We could break this into smaller tasks."
+          },
+          {
+            "vi": "Ở dự án trước, bên em làm bằng cách...",
+            "en": "On my last project, we did it by..."
+          },
+          {
+            "vi": "Em vẫn chưa chắc nên chọn hướng nào.",
+            "en": "I’m still not sure which way to go."
+          }
+        ]
+      },
+      {
+        "id": "day-5",
+        "title": "Đồng ý và phản biện",
+        "focus": "Đồng ý · Phản biện lịch sự",
+        "sentences": [
+          {
+            "vi": "Hợp lý đấy.",
+            "en": "Makes sense."
+          },
+          {
+            "vi": "Ý hay đấy.",
+            "en": "Good point."
+          },
+          {
+            "vi": "Em đồng ý.",
+            "en": "I agree."
+          },
+          {
+            "vi": "Em cũng hiểu như vậy.",
+            "en": "I’m on the same page."
+          },
+          {
+            "vi": "Nghe ổn đấy.",
+            "en": "Sounds good."
+          },
+          {
+            "vi": "Với em thì ổn.",
+            "en": "Works for me."
+          },
+          {
+            "vi": "Em hiểu ý anh, nhưng...",
+            "en": "I see your point, but..."
+          },
+          {
+            "vi": "Em chưa chắc về điều đó.",
+            "en": "I’m not sure about that."
+          },
+          {
+            "vi": "Em nhìn vấn đề hơi khác một chút.",
+            "en": "I see it a bit differently."
+          },
+          {
+            "vi": "Điều em lo duy nhất là...",
+            "en": "My only concern is..."
+          },
+          {
+            "vi": "Mình đã nghĩ tới... chưa?",
+            "en": "Have we thought about...?"
+          },
+          {
+            "vi": "Như vậy có gây ra... không?",
+            "en": "Wouldn’t that cause...?"
+          },
+          {
+            "vi": "Em sẵn sàng nghe các ý kiến khác.",
+            "en": "I’m open to other ideas."
+          }
+        ]
+      },
+      {
+        "id": "day-6",
+        "title": "Bàn giải pháp kỹ thuật",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Ý tưởng là...",
+            "en": "The idea is to..."
+          },
+          {
+            "vi": "Em chọn cách này vì...",
+            "en": "I went with this because..."
+          },
+          {
+            "vi": "Cách này dễ bảo trì hơn.",
+            "en": "It’s easier to maintain."
+          },
+          {
+            "vi": "Cách này giúp mình linh hoạt hơn về sau.",
+            "en": "It gives us more flexibility later."
+          },
+          {
+            "vi": "Nhược điểm là...",
+            "en": "The downside is that..."
+          },
+          {
+            "vi": "Có một vài đánh đổi.",
+            "en": "There are some trade-offs."
+          },
+          {
+            "vi": "Còn tùy trường hợp sử dụng.",
+            "en": "It depends on the use case."
+          },
+          {
+            "vi": "Còn tùy lượng dữ liệu mình có.",
+            "en": "It depends on how much data we have."
+          },
+          {
+            "vi": "Em lo về khả năng scale của cách này.",
+            "en": "I’m worried about how this scales."
+          },
+          {
+            "vi": "Chỗ này có thể thành điểm nghẽn.",
+            "en": "This could become a bottleneck."
+          },
+          {
+            "vi": "Cách đó có lẽ hơi quá so với nhu cầu hiện tại.",
+            "en": "That’s probably overkill for now."
+          },
+          {
+            "vi": "Mình đừng tối ưu quá sớm.",
+            "en": "Let’s not optimize too early."
+          },
+          {
+            "vi": "Mình có thể xem lại sau.",
+            "en": "We can revisit this later."
+          }
+        ]
+      },
+      {
+        "id": "day-7",
+        "title": "Nhờ hỗ trợ",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Em đang hơi bị kẹt.",
+            "en": "I’m a bit stuck."
+          },
+          {
+            "vi": "Khi nào rảnh anh xem giúp em nhé.",
+            "en": "Can you take a look when you get a chance?"
+          },
+          {
+            "vi": "Anh gợi ý hướng xử lý giúp em được không?",
+            "en": "Can you point me in the right direction?"
+          },
+          {
+            "vi": "Anh từng gặp cái này chưa?",
+            "en": "Have you seen this before?"
+          },
+          {
+            "vi": "Em thử vài cách rồi mà chưa cách nào được.",
+            "en": "I’ve tried a few things, but nothing worked."
+          },
+          {
+            "vi": "Em nghĩ là mình đang bỏ sót gì đó.",
+            "en": "I think I’m missing something."
+          },
+          {
+            "vi": "Mình cùng xem qua được không?",
+            "en": "Can we go through it together?"
+          },
+          {
+            "vi": "Em muốn nghe thêm ý kiến khác.",
+            "en": "I’d like a second opinion."
+          }
+        ]
+      },
+      {
+        "id": "day-8",
+        "title": "Điều tra bug",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Em reproduce được lỗi rồi.",
+            "en": "I can reproduce it."
+          },
+          {
+            "vi": "Em chưa reproduce được ở máy em.",
+            "en": "I can’t reproduce it on my side."
+          },
+          {
+            "vi": "Lỗi chỉ xảy ra khi...",
+            "en": "It only happens when..."
+          },
+          {
+            "vi": "Lỗi không xảy ra đều.",
+            "en": "It’s not consistent."
+          },
+          {
+            "vi": "Em đang thu hẹp phạm vi.",
+            "en": "I’m trying to narrow it down."
+          },
+          {
+            "vi": "Có vẻ liên quan đến các thay đổi gần đây.",
+            "en": "It looks related to the recent changes."
+          },
+          {
+            "vi": "Em đoán là...",
+            "en": "My guess is that..."
+          },
+          {
+            "vi": "Em chưa tìm ra nguyên nhân gốc.",
+            "en": "I haven’t found the root cause yet."
+          },
+          {
+            "vi": "Em nghĩ em tìm ra vấn đề rồi.",
+            "en": "I think I found the problem."
+          },
+          {
+            "vi": "Lỗi bắt đầu sau lần deploy gần nhất.",
+            "en": "It started after the last deploy."
+          },
+          {
+            "vi": "Em sẽ tìm hiểu kỹ hơn.",
+            "en": "I’ll dig into it."
+          }
+        ]
+      },
+      {
+        "id": "day-9",
+        "title": "Báo cáo tiến độ",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Cập nhật nhanh: ...",
+            "en": "Quick update: ..."
+          },
+          {
+            "vi": "Hiện em đang làm...",
+            "en": "I’m working on ... right now."
+          },
+          {
+            "vi": "Em sắp xong rồi.",
+            "en": "I’m almost done."
+          },
+          {
+            "vi": "Phần chính xong rồi. Em chỉ cần xử lý thêm vài edge case.",
+            "en": "The main part is done. I just need to handle a few edge cases."
+          },
+          {
+            "vi": "Em đang viết test.",
+            "en": "I’m writing tests now."
+          },
+          {
+            "vi": "Đã sẵn sàng để review.",
+            "en": "It’s ready for review."
+          },
+          {
+            "vi": "Đã sẵn sàng để QA test.",
+            "en": "It’s ready for QA."
+          },
+          {
+            "vi": "Em vẫn đang chờ feedback.",
+            "en": "Still waiting on feedback."
+          },
+          {
+            "vi": "Dự kiến ngày mai xong.",
+            "en": "Should be done by tomorrow."
+          },
+          {
+            "vi": "Xong em báo anh.",
+            "en": "I’ll let you know when it’s done."
+          }
+        ]
+      },
+      {
+        "id": "day-10",
+        "title": "Blocker, estimate và ưu tiên",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Em đang bị chặn bởi...",
+            "en": "I’m blocked on..."
+          },
+          {
+            "vi": "Em gặp một vấn đề.",
+            "en": "I ran into an issue."
+          },
+          {
+            "vi": "Việc này lâu hơn em tưởng.",
+            "en": "It’s taking longer than I thought."
+          },
+          {
+            "vi": "Việc này phụ thuộc vào team khác.",
+            "en": "We depend on another team for this."
+          },
+          {
+            "vi": "Em đang chờ BA xác nhận.",
+            "en": "I’m waiting for the BA to confirm."
+          },
+          {
+            "vi": "Việc này có thể ảnh hưởng đến timeline.",
+            "en": "This might affect the timeline."
+          },
+          {
+            "vi": "Có thể mình sẽ không kịp deadline.",
+            "en": "We might miss the deadline."
+          },
+          {
+            "vi": "Báo trước với anh một chút...",
+            "en": "Just a heads-up..."
+          },
+          {
+            "vi": "Trong lúc chờ, em làm việc khác.",
+            "en": "I’ll work on something else in the meantime."
+          },
+          {
+            "vi": "Ước lượng sơ bộ: khoảng hai ngày.",
+            "en": "Rough estimate: about two days."
+          },
+          {
+            "vi": "Giờ khó nói lắm. Em cần tìm hiểu trước.",
+            "en": "Hard to say right now. I need to look into it first."
+          },
+          {
+            "vi": "Em sẽ cộng thêm thời gian dự phòng cho test.",
+            "en": "I’ll add some buffer for testing."
+          },
+          {
+            "vi": "Em không muốn hứa quá khả năng.",
+            "en": "I don’t want to overpromise."
+          },
+          {
+            "vi": "Deadline đó hơi gấp.",
+            "en": "That deadline is a bit tight."
+          },
+          {
+            "vi": "Mình có thể ra phần chính trước.",
+            "en": "We could ship the core part first."
+          },
+          {
+            "vi": "Em nên làm cái nào trước?",
+            "en": "Which one should I do first?"
+          },
+          {
+            "vi": "Việc này gấp hơn việc em đang làm không?",
+            "en": "Is this more urgent than what I’m doing now?"
+          },
+          {
+            "vi": "Việc này có thể chờ sprint sau.",
+            "en": "This can wait until next sprint."
+          },
+          {
+            "vi": "Mình tạm dừng việc này nhé.",
+            "en": "Let’s put this on hold for now."
+          }
+        ]
+      },
+      {
+        "id": "day-11",
+        "title": "Code review",
+        "focus": "Khi mình review · Khi được review",
+        "sentences": [
+          {
+            "vi": "Sao mình làm theo cách này vậy?",
+            "en": "Why did we do it this way?"
+          },
+          {
+            "vi": "Mình đơn giản phần này một chút được không?",
+            "en": "Can we simplify this a bit?"
+          },
+          {
+            "vi": "Mình đã có helper cho việc này rồi.",
+            "en": "We already have a helper for this."
+          },
+          {
+            "vi": "Tách cái này ra thành method riêng được không?",
+            "en": "Can we pull this out into a separate method?"
+          },
+          {
+            "vi": "Điều gì xảy ra nếu giá trị này là null?",
+            "en": "What happens if this is null?"
+          },
+          {
+            "vi": "Ở đây mình xử lý hết edge case chưa?",
+            "en": "Are we handling all the edge cases here?"
+          },
+          {
+            "vi": "Thêm test cho trường hợp này nhé?",
+            "en": "Maybe add a test for this case?"
+          },
+          {
+            "vi": "Góp ý nhỏ: ...",
+            "en": "Nit: ..."
+          },
+          {
+            "vi": "Không chặn PR, nhưng đáng cân nhắc.",
+            "en": "Not a blocker, but worth thinking about."
+          },
+          {
+            "vi": "Code ổn rồi.",
+            "en": "LGTM."
+          },
+          {
+            "vi": "Phát hiện hay đấy!",
+            "en": "Nice catch!"
+          },
+          {
+            "vi": "Ý hay, cảm ơn anh.",
+            "en": "Good point, thanks."
+          },
+          {
+            "vi": "À, em bỏ sót chỗ đó.",
+            "en": "Oh, I missed that."
+          },
+          {
+            "vi": "Em chưa nghĩ tới điều đó.",
+            "en": "I hadn’t thought about that."
+          },
+          {
+            "vi": "Em sẽ sửa.",
+            "en": "I’ll fix it."
+          },
+          {
+            "vi": "Em cập nhật rồi. Anh xem lại giúp em nhé?",
+            "en": "Updated. Can you take another look?"
+          },
+          {
+            "vi": "Em làm cách này vì...",
+            "en": "I did it this way because..."
+          },
+          {
+            "vi": "Phần đó mình xử lý trong PR riêng được không?",
+            "en": "Can we handle that in a separate PR?"
+          }
+        ]
+      },
+      {
+        "id": "day-12",
+        "title": "Sự cố production",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Production đang có sự cố.",
+            "en": "We’ve got an issue in prod."
+          },
+          {
+            "vi": "Bên em đang kiểm tra.",
+            "en": "We’re looking into it."
+          },
+          {
+            "vi": "Bao nhiêu user bị ảnh hưởng?",
+            "en": "How many users are affected?"
+          },
+          {
+            "vi": "Mình khôi phục dịch vụ trước đã.",
+            "en": "Let’s get the service back up first."
+          },
+          {
+            "vi": "Có cách xử lý tạm thời không?",
+            "en": "Is there a workaround?"
+          },
+          {
+            "vi": "Có thể mình phải rollback.",
+            "en": "We might need to roll back."
+          },
+          {
+            "vi": "Bên em đã tìm ra nguyên nhân gốc.",
+            "en": "We found the root cause."
+          },
+          {
+            "vi": "Bên em đã đẩy hotfix.",
+            "en": "We pushed a hotfix."
+          },
+          {
+            "vi": "Giờ đã bình thường trở lại.",
+            "en": "It’s back to normal now."
+          },
+          {
+            "vi": "Bên em vẫn đang theo dõi.",
+            "en": "We’re still monitoring it."
+          },
+          {
+            "vi": "Mình cần đảm bảo chuyện này không lặp lại.",
+            "en": "We need to make sure this doesn’t happen again."
+          }
+        ]
+      },
+      {
+        "id": "day-13",
+        "title": "Trong cuộc họp",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Em bổ sung một ý được không?",
+            "en": "Can I add something?"
+          },
+          {
+            "vi": "Xin lỗi, em xen vào một chút được không?",
+            "en": "Sorry, can I jump in?"
+          },
+          {
+            "vi": "Mình quay lại ý trước được không?",
+            "en": "Can we go back to the previous point?"
+          },
+          {
+            "vi": "Anh nói rõ hơn được không?",
+            "en": "Can you elaborate on that?"
+          },
+          {
+            "vi": "Để em chia sẻ màn hình.",
+            "en": "Let me share my screen."
+          },
+          {
+            "vi": "Mọi người đã thống nhất chưa?",
+            "en": "Are we all on the same page?"
+          },
+          {
+            "vi": "Ai nhận việc này?",
+            "en": "Who’s taking this?"
+          },
+          {
+            "vi": "Bước tiếp theo là gì?",
+            "en": "What’s the next step?"
+          },
+          {
+            "vi": "Chuyện này mình trao đổi riêng sau nhé.",
+            "en": "Let’s take this offline."
+          },
+          {
+            "vi": "Lát mình quay lại chuyện này sau nhé.",
+            "en": "Let’s circle back to this later."
+          }
+        ]
+      },
+      {
+        "id": "day-14",
+        "title": "Khi chưa biết hoặc chưa chắc",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Em chưa nhớ chính xác ngay được.",
+            "en": "I’m not sure off the top of my head."
+          },
+          {
+            "vi": "Em chưa từng làm với cái này.",
+            "en": "I haven’t worked with this before."
+          },
+          {
+            "vi": "Để em kiểm tra rồi phản hồi anh.",
+            "en": "Let me check and get back to you."
+          },
+          {
+            "vi": "Em chưa nắm được toàn bộ vấn đề.",
+            "en": "I don’t have the full picture yet."
+          },
+          {
+            "vi": "Theo như em biết thì...",
+            "en": "As far as I know..."
+          },
+          {
+            "vi": "Em không muốn đoán bừa.",
+            "en": "I don’t want to guess."
+          }
+        ]
+      },
+      {
+        "id": "day-15",
+        "title": "Giao tiếp với khách hàng",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Dạ, bên em làm được.",
+            "en": "Sure, we can do that."
+          },
+          {
+            "vi": "Để em kiểm tra xem cần làm những gì.",
+            "en": "Let me check what’s involved."
+          },
+          {
+            "vi": "Việc đó không nằm trong phạm vi ban đầu.",
+            "en": "That’s not in the original scope."
+          },
+          {
+            "vi": "Việc này có thể ảnh hưởng một số chức năng hiện có.",
+            "en": "It might affect some existing features."
+          },
+          {
+            "vi": "Bên em cần thêm chút thời gian để test kỹ.",
+            "en": "We’ll need a bit more time to test it properly."
+          },
+          {
+            "vi": "Bên em có vài phương án.",
+            "en": "We have a couple of options."
+          },
+          {
+            "vi": "Nếu giảm phạm vi thì bên em giao nhanh hơn được.",
+            "en": "We can deliver faster if we cut the scope."
+          },
+          {
+            "vi": "Anh chị thấy như vậy ổn không?",
+            "en": "Does that work for you?"
+          },
+          {
+            "vi": "Bên em sẽ tiếp tục cập nhật cho anh chị.",
+            "en": "We’ll keep you posted."
+          }
+        ]
+      },
+      {
+        "id": "day-16",
+        "title": "Nhận lỗi và feedback",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Phần đó là lỗi của em.",
+            "en": "That’s on me."
+          },
+          {
+            "vi": "Đáng lẽ em phải phát hiện ra.",
+            "en": "I should’ve caught that."
+          },
+          {
+            "vi": "Em hiểu sai requirement.",
+            "en": "I misunderstood the requirement."
+          },
+          {
+            "vi": "Xin lỗi, em bỏ sót.",
+            "en": "Sorry, I missed that."
+          },
+          {
+            "vi": "Em sẽ sửa ngay.",
+            "en": "I’ll fix it right away."
+          },
+          {
+            "vi": "Em sẽ thêm test để không lặp lại.",
+            "en": "I’ll add a test so it doesn’t happen again."
+          },
+          {
+            "vi": "Cảm ơn anh đã góp ý.",
+            "en": "Thanks for the feedback."
+          },
+          {
+            "vi": "Rất hữu ích, cảm ơn anh.",
+            "en": "That’s helpful, thanks."
+          },
+          {
+            "vi": "Có gì em có thể làm tốt hơn không?",
+            "en": "Is there anything I could do better?"
+          },
+          {
+            "vi": "Em sẽ ghi nhớ.",
+            "en": "I’ll keep that in mind."
+          }
+        ]
+      },
+      {
+        "id": "day-17",
+        "title": "Kết thúc cuộc trao đổi",
+        "focus": "",
+        "sentences": [
+          {
+            "vi": "Được rồi, em bắt đầu làm nhé.",
+            "en": "Okay, I’ll get started."
+          },
+          {
+            "vi": "Mình chọn hướng đó nhé.",
+            "en": "Let’s go with that."
+          },
+          {
+            "vi": "Nghe ổn đấy.",
+            "en": "Sounds like a plan."
+          },
+          {
+            "vi": "Phần tiếp theo cứ để em lo.",
+            "en": "I’ll take it from here."
+          },
+          {
+            "vi": "Cảm ơn anh đã giúp.",
+            "en": "Thanks for the help."
+          },
+          {
+            "vi": "Cảm ơn anh đã báo trước.",
+            "en": "Thanks for the heads-up."
+          },
+          {
+            "vi": "Có gì thay đổi thì báo em nhé.",
+            "en": "Let me know if anything changes."
+          },
+          {
+            "vi": "Có câu hỏi gì thì nhắn em nhé.",
+            "en": "Ping me if you have any questions."
+          }
+        ]
+      }
+    ]
+  }
+]
